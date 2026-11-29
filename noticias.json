@@ -1,6 +1,95 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "noticias": [
+  {
+   "slug": "inflacion-noviembre-2026-consultoras-1-8-1-9-alimentos-semana",
+   "categoria": "inflacion",
+   "titulo": "Inflación de noviembre: consultoras ven entre 1,8% y 1,9%",
+   "h1": "Las consultoras estiman que la inflación de noviembre bajaría a 1,8%-1,9%, pero los alimentos repuntaron en la última semana",
+   "descripcion": "Las consultoras proyectan una inflación de 1,8% a 1,9% para noviembre de 2026, tras el 2,2% de octubre. Qué muestran los alimentos y qué mirar si ahorrás.",
+   "resumen": "Las estimaciones privadas ubican la inflación de noviembre de 2026 entre 1,8% y 1,9%, debajo del 2,2% de octubre. EconViews registró una suba de 0,7% en alimentos en la cuarta semana y la duda es el efecto del dólar.",
+   "publicado": "2026-11-29T08:45:00-03:00",
+   "modificado": "2026-11-29T08:45:00-03:00",
+   "cuerpo": "<p>A pocos días de que termine el mes, las consultoras privadas anticipan que la <strong>inflación de noviembre de 2026 se ubicaría entre 1,8% y 1,9%</strong>, por debajo del <strong>2,2% que el INDEC informó para octubre</strong>. Así lo recopiló Infobae el 23 de noviembre. El último relevamiento de alimentos, publicado el viernes 27, mostró sin embargo un repunte: según EconViews, la canasta de supermercados subió <strong>0,7% en la cuarta semana</strong> del mes.</p>\n<h2>Qué dicen los relevamientos semanales</h2>\n<p>Las consultoras siguen los precios semana a semana, sobre todo en alimentos, que pesan mucho en el bolsillo. Estos fueron los datos de la tercera semana de noviembre, según Infobae:</p>\n<ul>\n<li><strong>LCG</strong>: alimentos y bebidas subieron 0,3% en la semana y acumulaban 0,9% en el mes. El promedio de cuatro semanas quedó en 1,2%, 0,2 puntos porcentuales menos que antes.</li>\n<li><strong>EconViews</strong>: la canasta de supermercado cayó 0,1%, con verdulería en baja de 2,1% y lácteos en alza de 0,5%. El acumulado de cuatro semanas era 1,4%.</li>\n<li><strong>Analytica</strong>: alimentos con un acumulado de cuatro semanas de 1,7%.</li>\n<li><strong>Invecq</strong>: alimentos y bebidas no alcohólicas con una deflación de 0,1%, mientras que el nivel general subió 0,3%, empujado por equipamiento del hogar (2,4%) y bebidas alcohólicas (1,3%).</li>\n</ul>\n<p>En la cuarta semana, EconViews registró una suba de 0,7%, con almacén en 2,1% y carnes en -0,2%, y llevó el acumulado del mes a <strong>1,3%</strong>, según el resumen publicado el 27 de noviembre. Si querés comparar con los meses anteriores, en la página de <a href=\"/inflacion/2026/\">inflación mensual 2026</a> tenés la serie completa.</p>\n<h2>El dólar, la duda para el cierre del mes</h2>\n<p>El factor que mira el mercado es el tipo de cambio. De acuerdo con Infobae, en la semana del 16 al 20 de noviembre el dólar mayorista pasó de $1.551 a $1.580 y ya acumulaba una suba de 2,5% desde el último día de octubre. Claudio Caprarulo, de Analytica, explicó que el efecto sobre los precios de noviembre podría ser acotado y que \"quizás podría pegar incluso en diciembre\". Alejandro Giacoia, de EconViews, dijo que el impacto \"todavía no fue tan grande\". Podés seguir la cotización en <a href=\"/dolar/mayorista/\">dólar mayorista hoy</a> y ver qué espera el mercado en la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>.</p>\n<h2>Qué significa para tu plazo fijo</h2>\n<p>Para el ahorrista, la inflación es la vara para medir si un depósito gana o pierde poder de compra. Si noviembre cierra cerca de 1,9%, un plazo fijo necesita una tasa mensual parecida para empatarle. Antes de renovar, conviene mirar el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y revisar si hoy el <a href=\"/plazo-fijo/le-gana-a-la-inflacion/\">plazo fijo le gana a la inflación</a>. También podés comparar el rendimiento de las <a href=\"/billeteras/\">billeteras virtuales</a>, que dan liquidez diaria. La decisión es de cada persona y depende de sus plazos y necesidades.</p>\n<h2>Cuándo se conoce el dato oficial</h2>\n<p>El número oficial lo publica el INDEC en la primera quincena de diciembre. Mientras tanto, las estimaciones privadas son una referencia, no un dato: los relevamientos semanales cubren sobre todo alimentos y pueden diferir del IPC, que incluye servicios y tarifas. Para ver qué proyectan los analistas que consulta el BCRA, revisá las <a href=\"/expectativas-de-mercado/\">expectativas de mercado</a>.</p>",
+   "datos_clave": [
+    [
+     "Estimación privada noviembre",
+     "1,8% a 1,9%",
+     "Recopilación de Infobae (23/11)"
+    ],
+    [
+     "IPC octubre (INDEC)",
+     "2,2%",
+     "Último dato oficial"
+    ],
+    [
+     "Alimentos 4ª semana (EconViews)",
+     "0,7%",
+     "Acumulado del mes: 1,3%"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Alimentos en supermercados GBA, noviembre 2026",
+    "descripcion": "Variación semanal en %. Fuente: EconViews, vía Eduardo German.",
+    "sufijo": "%",
+    "items": [
+     [
+      "Semana 1",
+      0.4
+     ],
+     [
+      "Semana 2",
+      0.3
+     ],
+     [
+      "Semana 3",
+      -0.1
+     ],
+     [
+      "Semana 4",
+      0.7
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Cuánto daría la inflación de noviembre de 2026?",
+     "Las consultoras privadas proyectan entre 1,8% y 1,9%, según la recopilación de Infobae. El dato oficial lo publica el INDEC en diciembre."
+    ],
+    [
+     "¿Cuánto fue la inflación de octubre de 2026?",
+     "El INDEC informó 2,2% mensual para octubre."
+    ],
+    [
+     "¿Por qué preocupa el dólar?",
+     "El mayorista acumulaba 2,5% de suba desde fin de octubre al 20/11; los analistas creen que su efecto podría verse más en diciembre."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae – Inflación de noviembre: los últimos relevamientos arrojaron buenos datos",
+     "url": "https://www.infobae.com/economia/2026/11/23/inflacion-de-noviembre-los-ultimos-relevamientos-arrojaron-buenos-datos-pero-hay-dudas-por-la-suba-del-dolar/"
+    },
+    {
+     "nombre": "Análisis Digital – Las proyecciones privadas dan que noviembre puede tener una inflación apenas por debajo del 2%",
+     "url": "https://www.analisisdigital.com.ar/economia/2026/11/23/las-proyecciones-privadas-dan-que-noviembre-puede-tener-una-inflacion-apenas-por-debajo-del-2"
+    },
+    {
+     "nombre": "Eduardo German – Alimentos y bebidas subieron 0,7% en la cuarta semana de noviembre, según Econviews",
+     "url": "https://eduardogerman.com/2026/11/27/alimentos-bebidas-subieron-07-cuarta-semana-noviembre-econviews"
+    }
+   ],
+   "relacionados": [
+    [
+     "/inflacion/2026/",
+     "Inflación mensual 2026"
+    ],
+    [
+     "/plazo-fijo/le-gana-a-la-inflacion/",
+     "¿El plazo fijo le gana a la inflación?"
+    ]
+   ]
+  },
   {
    "slug": "riesgo-pais-perfora-1000-puntos-bcra-compra-61-millones-27-noviembre-2026",
    "categoria": "mercado-argentino",
