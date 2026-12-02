@@ -1,6 +1,122 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "noticias": [
+  {
+   "slug": "dolar-oficial-record-1640-riesgo-pais-1022-reservas-1-diciembre-2026",
+   "categoria": "dolar",
+   "titulo": "Dólar oficial récord a $1.640 y riesgo país tocó 1.022",
+   "h1": "Diciembre arranca con dólar oficial récord de $1.640, riesgo país que tocó 1.022 puntos y reservas en US$49.373 millones",
+   "descripcion": "El 1 de diciembre el dólar oficial cerró en récord de $1.640, el riesgo país tocó 1.022 puntos y las reservas del BCRA subieron a US$49.373 millones.",
+   "resumen": "El dólar oficial cerró el 1 de diciembre en un récord nominal de $1.640 en el Banco Nación, mientras el riesgo país llegó a 1.022 puntos antes de bajar. El BCRA no compró divisas, pero las reservas subieron US$1.937 millones por movimientos de inicio de mes.",
+   "publicado": "2026-12-02T08:45:00-03:00",
+   "modificado": "2026-12-02T08:45:00-03:00",
+   "imagen": {
+    "url": "https://raw.githubusercontent.com/Mirdelakrua/tasometro-noticias/main/imagenes/dolar-oficial-record-1640-riesgo-pais-1022-reservas-1-diciembre-2026.jpg",
+    "ruta": "imagenes/dolar-oficial-record-1640-riesgo-pais-1022-reservas-1-diciembre-2026.jpg",
+    "alt": "Billetes de dólares y pesos argentinos sobre un escritorio con un gráfico bursátil de fondo",
+    "ancho": 1600,
+    "alto": 900
+   },
+   "cuerpo": "<p>El primer día hábil de diciembre dejó un nuevo récord nominal para el dólar oficial: el <strong>martes 1 de diciembre de 2026</strong> el Banco Nación cerró a <strong>$1.640</strong> para la venta y el mayorista a <strong>$1.617</strong>, $7 más que el lunes. En paralelo, el riesgo país volvió a superar los 1.000 puntos durante la jornada (tocó 1.022) y las acciones argentinas cayeron, aunque el índice terminó el día por debajo de esa marca.</p>\n\n<h2>Dólar: oficial en máximo y blue a la baja</h2>\n<p>Según el relevamiento de Ámbito al cierre, el dólar oficial en el Banco Nación quedó en $1.590 para la compra y $1.640 para la venta, mientras que el blue cerró a <strong>$1.665</strong>, con una baja de $15 en el día según Los Andes. Los dólares financieros se movieron poco: el MEP terminó cerca de $1.653-$1.657 y el contado con liquidación en torno a $1.749-$1.754, según la fuente. Podés seguir las cotizaciones en <a href=\"/dolar/oficial/\">dólar oficial hoy</a> y en <a href=\"/dolar/mep/\">dólar MEP hoy</a>.</p>\n<p>El mayorista acumuló en noviembre una suba cercana al 5%, de acuerdo con Ámbito, y sigue lejos del techo de la banda cambiaria: según DolarHoy, ese techo pasa de $1.989,12 a $2.032,88 el 31 de diciembre.</p>\n\n<h2>Riesgo país: superó los 1.000 y luego bajó</h2>\n<p>El índice que elabora JP Morgan arrancó la rueda en alza y llegó a 1.022 puntos, pero hacia el cierre retrocedió por debajo de los 1.000: Noticias Argentinas informó un cierre de 964 puntos e Infobae ubicó el mínimo del día en 968. En noviembre, el indicador había subido 25,2%, desde los 787 puntos de fines de octubre. Para ver cómo se compara con otros momentos, mirá el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n<p>Los bonos Globales cerraron con bajas leves (entre 0,19% y 0,71%) y el S&amp;P Merval cayó alrededor de 2% en pesos. En Wall Street, los ADR de bancos fueron los más castigados: BBVA y Grupo Supervielle perdieron cerca de 7%, mientras que YPF subió entre 4% y 6%. Un analista de Criteria citado por Noticias Argentinas atribuyó el movimiento a un \"disparador externo\", la corrección de las acciones tecnológicas en Wall Street.</p>\n\n<h2>BCRA: sin compras, pero reservas en alza</h2>\n<p>El Banco Central no compró dólares el 1 de diciembre. Aun así, las reservas brutas subieron US$1.937 millones y quedaron en <strong>US$49.373 millones</strong>. Infobae explicó que el salto corresponde al regreso de fondos de los bancos que suelen salir a fin de mes, es decir, un movimiento técnico y no una compra de divisas. En todo noviembre, el BCRA adquirió US$517 millones y en lo que va de 2026 acumula unos US$16.480 millones.</p>\n\n<h2>Qué significa para el ahorrista</h2>\n<ul>\n<li><strong>Si comprás dólares:</strong> el oficial está en máximo nominal y el blue cerró apenas por encima, así que conviene comparar los distintos tipos de cambio antes de operar.</li>\n<li><strong>Si ahorrás en pesos:</strong> las tasas de referencia subieron levemente (la BADLAR pasó de 22,06% a 22,13%, según Ámbito). Compará el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y lo que pagan las <a href=\"/billeteras/\">billeteras virtuales</a>.</li>\n<li><strong>Si querés anticipar el cierre de año:</strong> en la página de <a href=\"/dolar/proyeccion/\">proyección del dólar</a> y en las <a href=\"/expectativas-de-mercado/\">expectativas de mercado del REM</a> podés ver qué esperan los analistas.</li>\n</ul>\n<p>En el horizonte cercano aparecen vencimientos de deuda en dólares por unos US$4.400 millones el 9 de enero, según DolarHoy. La decisión de cómo ubicar los ahorros es de cada persona y depende de sus plazos y objetivos.</p>",
+   "datos_clave": [
+    [
+     "Dólar oficial BNA",
+     "$1.640",
+     "Venta, récord nominal (1/12)"
+    ],
+    [
+     "Riesgo país",
+     "1.022 pb",
+     "Máximo intradiario; cerró debajo de 1.000"
+    ],
+    [
+     "Reservas BCRA",
+     "US$49.373 M",
+     "+US$1.937 M sin compras (1/12)"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Cotizaciones del dólar al cierre del 1 de diciembre de 2026",
+    "descripcion": "Valores de venta en pesos según Ámbito.",
+    "sufijo": "$",
+    "items": [
+     [
+      "Mayorista",
+      1617
+     ],
+     [
+      "Oficial BNA",
+      1640
+     ],
+     [
+      "MEP",
+      1652.83
+     ],
+     [
+      "Blue",
+      1665
+     ],
+     [
+      "CCL",
+      1748.58
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿A cuánto cerró el dólar oficial el 1 de diciembre de 2026?",
+     "En el Banco Nación cerró a $1.590 para la compra y $1.640 para la venta, un récord nominal. El mayorista terminó en $1.617."
+    ],
+    [
+     "¿Por qué subieron las reservas si el BCRA no compró dólares?",
+     "Según Infobae, por el regreso de fondos de los bancos que suelen salir a fin de mes: es un movimiento técnico, no una compra."
+    ],
+    [
+     "¿Cuánto compró el BCRA en noviembre?",
+     "US$517 millones en todo el mes, y unos US$16.480 millones en lo que va de 2026."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ámbito: Dólar hoy, a cuánto cerró este martes 1 de diciembre",
+     "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-martes-1-diciembre-n6351372"
+    },
+    {
+     "nombre": "Ámbito: Dólar blue hoy, a cuánto cerró este martes 1 de diciembre",
+     "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-martes-1-diciembre-n6351373"
+    },
+    {
+     "nombre": "Ámbito: El BCRA arrancó diciembre sin comprar dólares",
+     "url": "https://www.ambito.com/finanzas/el-bcra-arranco-diciembre-comprar-dolares-pero-las-reservas-volvieron-acercarse-los-us50000-millones-n6351414"
+    },
+    {
+     "nombre": "Infobae: El riesgo país cerró a la baja tras superar los 1.000 puntos",
+     "url": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-cerro-a-la-baja-tras-superar-los-1000-puntos-el-dolar-subio-por-segundo-dia-y-cayeron-las-acciones-argentinas/"
+    },
+    {
+     "nombre": "Noticias Argentinas: Algunos bonos rebotaron al cierre y bajó el riesgo país",
+     "url": "https://noticiasargentinas.com/economia/baja-de-bonos-y-el-riesgo-pais-se-mantuvo-por-encima-de-los-1-000-puntos_a6b0f2ac2030b36cd43a8b6ff"
+    },
+    {
+     "nombre": "DolarHoy: El dólar blue arranca diciembre en baja y el BCRA cerró noviembre con US$517 millones",
+     "url": "https://dolarhoy.com/dolar/el-dolar-blue-arranca-diciembre-en-baja-y-el-bcra-cerro-noviembre-con-us-517-millones-202612111410"
+    },
+    {
+     "nombre": "Los Andes vía Beloud: El dólar trepa a $1.640 y el riesgo país vuelve a estar por encima de los 1.000 puntos",
+     "url": "https://www.beloud.com/news/150307169"
+    }
+   ],
+   "relacionados": [
+    [
+     "/dolar/blue/",
+     "Dólar blue hoy"
+    ],
+    [
+     "/riesgo-pais/",
+     "Riesgo país hoy"
+    ]
+   ]
+  },
   {
    "slug": "balance-noviembre-2026-riesgo-pais-sube-22-merval-cae-12-dolares",
    "categoria": "mercado-argentino",
