@@ -1,6 +1,107 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "noticias": [
+  {
+   "slug": "bcra-compra-38-millones-reservas-48803-riesgo-pais-995-2-diciembre-2026",
+   "categoria": "mercado-argentino",
+   "titulo": "El BCRA compró US$38 M y el riesgo país rozó los 1.000",
+   "h1": "El BCRA volvió a comprar dólares, pero las reservas cayeron a US$48.803 millones y el riesgo país cerró en 995 puntos",
+   "descripcion": "El 2 de diciembre el BCRA compró US$38 millones, las reservas bajaron a US$48.803 millones, el oficial quedó en $1.640 y el riesgo país cerró en 995.",
+   "resumen": "El miércoles 2 de diciembre el BCRA compró US$38 millones, aunque las reservas cayeron US$570 millones. El dólar oficial se mantuvo en $1.640 y el riesgo país volvió a rozar los 1.000 puntos.",
+   "publicado": "2026-12-03T09:00:00-03:00",
+   "modificado": "2026-12-03T09:00:00-03:00",
+   "cuerpo": "<p>El <strong>miércoles 2 de diciembre de 2026</strong> el Banco Central volvió a comprar dólares: adquirió <strong>US$38 millones</strong> en el mercado, su primera compra de diciembre. Aun así, las reservas brutas cayeron <strong>US$570 millones</strong> y cerraron en <strong>US$48.803 millones</strong>. El dólar oficial cortó una racha de subas y quedó en $1.640 en el Banco Nación, mientras que el riesgo país subió y volvió a rozar los 1.000 puntos.</p>\n\n<h2>Dólar: el oficial se frenó y el blue subió apenas</h2>\n<p>El mayorista cerró en <strong>$1.615</strong>, por debajo del martes, aunque durante la rueda tocó un nuevo máximo nominal de $1.623, según BAE Negocios. En el Banco Nación el minorista terminó en <strong>$1.640</strong> para la venta, el mismo valor récord del día anterior. El blue avanzó 0,3% hasta <strong>$1.670</strong>. Los financieros se movieron poco: el MEP cerró entre $1.653 y $1.660 y el contado con liquidación entre $1.743 y $1.758, según la fuente consultada. Podés seguir las cotizaciones en <a href=\"/dolar/blue/\">dólar blue hoy</a> y <a href=\"/dolar/mep/\">dólar MEP hoy</a>.</p>\n<p>El mayorista sigue lejos del techo de la banda cambiaria, que el miércoles estaba en <strong>$1.991,91</strong>. Para ver qué espera el mercado de acá a fin de año, está la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>.</p>\n\n<h2>Reservas: compra del BCRA, pero saldo negativo</h2>\n<p>La caída de US$570 millones en las reservas se dio pese a la compra del BCRA; las fuentes consultadas no detallaron el motivo puntual del movimiento. Con la operación del miércoles, las compras acumuladas en 2026 llegan a unos <strong>US$16.519 millones</strong>, según Economis. Hay que recordar que el día anterior las reservas habían subido por movimientos técnicos de inicio de mes, sin compras: el dato diario suele tener idas y vueltas que no cambian la tendencia por sí solos.</p>\n\n<h2>Riesgo país: de nuevo cerca de los 1.000 puntos</h2>\n<p>El índice de JP Morgan cerró en <strong>995 puntos básicos</strong>, 26 puntos por encima del martes, según Perfil y Economis (BAE Negocios lo ubicaba en 980 a media tarde). Lo llamativo es que los bonos en dólares subieron (el AL30 y el GD30 ganaron cerca de 1%), mientras las acciones de bancos cayeron en Wall Street y el Merval retrocedió 0,4% hasta unos 83.500 puntos. Para ponerlo en perspectiva, podés consultar el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n<p>En el mercado pesa la agenda de deuda de 2027. Se conoció un programa de financiamiento del BID por <strong>US$6.000 millones</strong> para ese año, un dato que llegó a bajar el riesgo país debajo de los 1.000 puntos antes de que volviera a subir, según Ámbito y Perfil.</p>\n\n<h2>Qué significa para el ahorrista</h2>\n<ul>\n<li><strong>Si comprás dólares:</strong> con el oficial y el MEP casi pegados, la brecha es chica. Conviene comparar el precio final de cada canal antes de operar.</li>\n<li><strong>Si ahorrás en pesos:</strong> el dólar estable y la tasa son las dos variables a mirar. Podés comparar el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y los rendimientos de las <a href=\"/billeteras/\">billeteras virtuales</a>.</li>\n<li><strong>Si mirás la inflación:</strong> el ritmo de precios define si la tasa te gana o no. Las <a href=\"/expectativas-de-mercado/\">expectativas de mercado</a> resumen qué esperan los analistas.</li>\n</ul>\n<p>Ninguno de estos datos es una recomendación: la decisión es de cada persona, según sus plazos, su necesidad de liquidez y cuánto riesgo está dispuesta a asumir.</p>",
+   "datos_clave": [
+    [
+     "Compras del BCRA",
+     "US$38 M",
+     "Primera compra de diciembre (2/12)"
+    ],
+    [
+     "Reservas brutas",
+     "US$48.803 M",
+     "-US$570 M en el día"
+    ],
+    [
+     "Riesgo país",
+     "995 pb",
+     "+26 puntos vs. el martes"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Cotizaciones del dólar al cierre del 2 de diciembre de 2026",
+    "descripcion": "Valores de venta en pesos según BAE Negocios.",
+    "sufijo": "$",
+    "items": [
+     [
+      "Mayorista",
+      1615
+     ],
+     [
+      "Oficial BNA",
+      1640
+     ],
+     [
+      "MEP",
+      1654
+     ],
+     [
+      "Blue",
+      1670
+     ],
+     [
+      "CCL",
+      1743
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Cuánto compró el BCRA el 2 de diciembre de 2026?",
+     "US$38 millones, su primera compra de diciembre. En 2026 acumula unos US$16.519 millones."
+    ],
+    [
+     "¿Por qué bajaron las reservas si el BCRA compró?",
+     "La caída de US$570 millones se dio pese a la compra y responde a otros movimientos del día que las fuentes no detallaron. Cerraron en US$48.803 millones."
+    ],
+    [
+     "¿A cuánto cerró el dólar oficial el 2 de diciembre?",
+     "En el Banco Nación quedó en $1.640 para la venta y el mayorista en $1.615."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "BAE Negocios: El dólar tocó otro récord, pero cortó su racha alcista y el BCRA volvió a comprar",
+     "url": "https://www.baenegocios.com/finanzas/el-dolar-toco-otro-record-pero-corto-su-racha-alcista-y-el-bcra-volvio-a-comprar/"
+    },
+    {
+     "nombre": "Economis: El riesgo país volvió a rozar los 1.000 puntos",
+     "url": "https://economis.com.ar/riesgo-pais-volvio-a-rozar-los-1-000-puntos/"
+    },
+    {
+     "nombre": "Perfil: Pese a las promesas del Gobierno, el riesgo país volvió a rozar los 1.000 puntos",
+     "url": "https://www.perfil.com/economia/pese-a-las-promesas-del-gobierno-el-riesgo-pais-volvio-a-rozar-los-1.000-puntos-ai3G60z15JEF"
+    },
+    {
+     "nombre": "Ámbito: Dólar hoy y dólar blue hoy minuto a minuto (2/12)",
+     "url": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-miercoles-2-diciembre-n6351531"
+    },
+    {
+     "nombre": "Noticias Argentinas: El dólar se mantuvo estable y el riesgo país vuelve a quedar al borde de los 1.000 puntos",
+     "url": "https://noticiasargentinas.com/economia/la-jornada-financiera-arranco-con-suba-del-dolar-y-del-riesgo-pais_a6b102704cd9527b1ac5d97fd"
+    }
+   ],
+   "relacionados": [
+    [
+     "/riesgo-pais/historico/",
+     "Riesgo país histórico"
+    ],
+    [
+     "/dolar/proyeccion/",
+     "Proyección del dólar"
+    ]
+   ]
+  },
   {
    "slug": "dolar-oficial-record-1640-riesgo-pais-1022-reservas-1-diciembre-2026",
    "categoria": "dolar",
