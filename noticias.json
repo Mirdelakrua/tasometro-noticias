@@ -1,6 +1,95 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "noticias": [
+  {
+   "slug": "bcra-compra-61-millones-99-diciembre-reservas-49166-3-diciembre-2026",
+   "categoria": "mercado-argentino",
+   "titulo": "El BCRA ya compró US$99 M en diciembre y suben reservas",
+   "h1": "El BCRA compró US$61 millones, ya suma US$99 millones en diciembre y las reservas volvieron a US$49.166 millones",
+   "descripcion": "El 3 de diciembre el BCRA compró US$61 millones, las reservas subieron a US$49.166 millones, el mayorista cerró en $1.618 y el riesgo país, debajo de 1.000.",
+   "resumen": "El jueves 3 de diciembre el BCRA compró US$61 millones y acumula US$99 millones en el mes. Las reservas subieron US$363 millones, el mayorista cerró en $1.618 y el riesgo país volvió a quedar debajo de los 1.000 puntos.",
+   "publicado": "2026-12-04T08:45:00-03:00",
+   "modificado": "2026-12-04T08:45:00-03:00",
+   "cuerpo": "<p>El <strong>jueves 3 de diciembre de 2026</strong> el Banco Central compró <strong>US$61 millones</strong> en el mercado de cambios y ya suma <strong>US$99 millones</strong> en las primeras tres ruedas del mes. Las reservas brutas subieron unos <strong>US$363 millones</strong> y cerraron en <strong>US$49.166 millones</strong>, empujadas sobre todo por la suba del oro. El dólar mayorista avanzó $3 hasta <strong>$1.618</strong> y el riesgo país, que durante la rueda llegó a tocar los 1.054 puntos, terminó otra vez por debajo de los 1.000.</p>\n\n<h2>Dólar: suba leve del oficial y calma en los paralelos</h2>\n<p>El mayorista cerró en $1.618, con una suba de 0,19% según BAE Negocios (El Cronista lo ubicó en $1.617,25). Operó en un rango estrecho, entre $1.617 y $1.621, y en lo que va de la semana acumula un alza de $13. En el Banco Nación el minorista quedó en <strong>$1.595 para la compra y $1.645 para la venta</strong>, mientras que el promedio de entidades relevado por el BCRA fue de $1.641,17.</p>\n<p>Los paralelos se movieron poco. El blue terminó en <strong>$1.665</strong> para la venta, con una baja de 0,3%. El MEP cerró en torno a $1.654-$1.656 y el contado con liquidación entre $1.747 y $1.752, según la fuente: la brecha con el oficial quedó cerca de 2,4% para el MEP y 8% para el CCL. El dólar tarjeta se ubicó en $2.138,50. Podés seguir las cotizaciones en <a href=\"/dolar/mep/\">dólar MEP hoy</a> y <a href=\"/dolar/blue/\">dólar blue hoy</a>.</p>\n<p>El techo de la banda cambiaria se ubicó en <strong>$1.993,31</strong>, un 23,2% por encima del mayorista, y el dólar a fin de año en el mercado de futuros cerró en $1.639, según BAE Negocios. Para ver qué espera el mercado para los próximos meses, está la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>.</p>\n\n<h2>Compras del BCRA y reservas</h2>\n<p>A los US$61 millones del jueves se suman los US$38 millones del miércoles. Según Diario Neuquino, el promedio diario de compras en diciembre es de US$33 millones, apenas por encima de los US$31 millones de noviembre y lejos de los US$66 millones de octubre; noviembre cerró con US$527 millones, el segundo registro mensual más bajo del año. Con esta operación, las compras acumuladas en 2026 llegan a unos <strong>US$16.584 millones</strong>.</p>\n<p>La recuperación de las reservas llega después de una caída de US$570 millones el día anterior. El dato del jueves todavía está sujeto a ajustes contables.</p>\n\n<h2>Riesgo país: volvió a pasar los 1.000 durante la rueda</h2>\n<p>El riesgo país superó otra vez los 1.000 puntos básicos y tocó un máximo de 1.054, pero después retrocedió y cerró entre <strong>984 y 988 puntos</strong>, según la fuente consultada, por debajo del registro del miércoles. Es un nivel que sigue mostrando cautela de los inversores: cuanto más alto el riesgo país, más caro le resulta al país financiarse. Podés comparar con el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n\n<h2>Qué significa para tu bolsillo</h2>\n<p>Para el ahorrista común, la foto del jueves muestra un dólar oficial que sube de a poco y paralelos estables, con una brecha baja. Del lado de las tasas, la TAMAR bajó de 24,25% a 24,13% nominal anual y la BADLAR de 23,31% a 22,44%, según Diario Neuquino: son referencias que suelen anticipar movimientos en lo que pagan los bancos. Antes de renovar un depósito conviene mirar el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y comparar con lo que rinden las <a href=\"/billeteras/\">billeteras virtuales</a>, y contrastar todo con la <a href=\"/expectativas-de-mercado/\">inflación esperada</a>. La decisión de qué hacer con los ahorros es de cada persona.</p>",
+   "datos_clave": [
+    [
+     "Compras del BCRA",
+     "US$61 M",
+     "US$99 M acumulados en diciembre (3/12)"
+    ],
+    [
+     "Reservas brutas",
+     "US$49.166 M",
+     "+US$363 M en el día, por el oro"
+    ],
+    [
+     "Riesgo país",
+     "984-988 pb",
+     "Tocó 1.054 durante la rueda"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Promedio diario de compras del BCRA",
+    "descripcion": "Compras diarias promedio por mes, en millones de dólares (diciembre: primeras tres ruedas). Fuente: Diario Neuquino.",
+    "sufijo": " M US$",
+    "items": [
+     [
+      "Octubre",
+      66
+     ],
+     [
+      "Noviembre",
+      31
+     ],
+     [
+      "Diciembre",
+      33
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Cuántos dólares compró el BCRA en diciembre de 2026?",
+     "Al 3 de diciembre acumulaba US$99 millones: US$38 millones el miércoles 2 y US$61 millones el jueves 3."
+    ],
+    [
+     "¿Por qué subieron las reservas el 3 de diciembre?",
+     "Subieron unos US$363 millones hasta US$49.166 millones, impulsadas principalmente por la suba del oro, además de la compra del BCRA."
+    ],
+    [
+     "¿A cuánto cerró el dólar oficial el 3 de diciembre?",
+     "En el Banco Nación cerró a $1.595 para la compra y $1.645 para la venta; el mayorista terminó en $1.618."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "BAE Negocios: El dólar retomó la suba y el Banco Central ya compró USD 99 millones en diciembre",
+     "url": "https://www.baenegocios.com/finanzas/el-dolar-retomo-la-suba-y-el-banco-central-ya-compro-usd-99-millones-en-diciembre/"
+    },
+    {
+     "nombre": "Ámbito: Dólar hoy, a cuánto cerró este jueves 3 de diciembre",
+     "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-3-diciembre-n6352294"
+    },
+    {
+     "nombre": "El Cronista: La presión cambiaria se contuvo, pero el mayorista subió",
+     "url": "https://www.cronista.com/finanzas-mercados/la-presion-cambiaria-se-contuvo-pero-el-mayorista-subio-cuantos-dolares-compro-el-bcra-y-que-esperar/"
+    },
+    {
+     "nombre": "Diario Neuquino: El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millones",
+     "url": "https://diarioneuquino.com.ar/el-bcra-compro-casi-us100-millones-en-el-mes-y-las-reservas-volvieron-a-superar-los-us49-000-millones/"
+    }
+   ],
+   "relacionados": [
+    [
+     "/riesgo-pais/historico/",
+     "Riesgo país histórico"
+    ],
+    [
+     "/plazo-fijo/le-gana-a-la-inflacion/",
+     "¿El plazo fijo le gana a la inflación?"
+    ]
+   ]
+  },
   {
    "slug": "bcra-compra-38-millones-reservas-48803-riesgo-pais-995-2-diciembre-2026",
    "categoria": "mercado-argentino",
