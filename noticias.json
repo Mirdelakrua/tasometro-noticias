@@ -1,6 +1,180 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-06",
  "noticias": [
+  {
+   "slug": "rem-bcra-noviembre-2026-inflacion-1-8-dolar-1616-tamar-24",
+   "categoria": "inflacion",
+   "titulo": "REM del BCRA: inflación de 1,8% y dólar a $1.616",
+   "h1": "REM de noviembre: el mercado espera inflación de 1,8% en noviembre, un dólar mayorista de $1.616 en diciembre y TAMAR de 24%",
+   "descripcion": "El REM de noviembre del BCRA, difundido el 4/12, prevé inflación de 1,8% para noviembre, dólar mayorista de $1.616 en diciembre y PBI de solo 0,6% en 2026.",
+   "resumen": "Según el REM de noviembre, publicado el 4 de diciembre, los analistas esperan una inflación de 1,8% para noviembre y un dólar mayorista promedio de $1.616 en diciembre. También recortaron el crecimiento de 2026 a 0,6%.",
+   "publicado": "2026-12-06T08:55:00-03:00",
+   "modificado": "2026-12-06T08:55:00-03:00",
+   "cuerpo": "<p>El <strong>viernes 4 de diciembre de 2026</strong> el Banco Central difundió el <strong>Relevamiento de Expectativas de Mercado (REM) de noviembre</strong>. Los <strong>45 participantes</strong> (33 consultoras y centros de investigación y 12 entidades financieras), consultados entre el 26 y el 30 de noviembre, esperan una <strong>inflación de 1,8% para noviembre</strong>, 0,1 punto más que en la encuesta anterior. Para la inflación núcleo también prevén 1,8%, 0,2 puntos por encima del relevamiento previo. El dato oficial lo publica el INDEC el martes 15 de diciembre.</p>\n\n<h2>Inflación: el mercado no ve bajas en el corto plazo</h2>\n<p>Según el detalle que publicó Perfil, la mediana de las respuestas ubica la inflación de <strong>diciembre en 1,9%</strong> y la de todo <strong>2026 en 31,1%</strong>. Un mes antes, en el REM de octubre, los analistas esperaban 1,7% para noviembre, 1,8% para diciembre y 30,4% para el año: es decir, las proyecciones volvieron a subir.</p>\n<p>Hacia adelante, el relevamiento anticipa una <strong>inflación de 23,5% para los próximos 12 meses</strong>, de <strong>23,2% para 2027</strong> y de <strong>17,1% para 2028</strong>. Podés seguir cómo vienen los datos mes a mes en <a href=\"/inflacion/2026/\">inflación 2026</a> y comparar con el histórico de pronósticos en <a href=\"/expectativas-de-mercado/\">expectativas de mercado del REM</a>.</p>\n\n<h2>Dólar: $1.616 en diciembre y más de $2.000 en 2027</h2>\n<p>Para el <strong>dólar mayorista</strong>, la mediana de las estimaciones da un promedio de <strong>$1.616 en diciembre de 2026</strong>, $26 más que en el REM de octubre ($1.590). Para <strong>diciembre de 2027</strong> la proyección es de <strong>$2.028</strong>, una suba esperada de 25,5% en doce meses. Como referencia, el viernes el mayorista cerró en $1.621. Si querés ver la evolución esperada mes a mes, está la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>.</p>\n\n<h2>Tasas y actividad</h2>\n<p>Los analistas prevén que la <strong>TAMAR de bancos privados</strong> cierre diciembre en <strong>24,0% nominal anual</strong> (1,97% efectivo mensual), sin cambios respecto del REM anterior, y que baje a <strong>22,5%</strong> en diciembre de 2027. La TAMAR es una tasa mayorista que sirve de referencia: lo que paga un banco a un ahorrista minorista puede ser distinto.</p>\n<p>Del lado de la actividad, el crecimiento esperado del PBI para 2026 se recortó a <strong>0,6%</strong>, una décima menos que en la encuesta previa. Los analistas estiman una caída de 1,8% en el tercer trimestre y un rebote de 1,5% en el cuarto.</p>\n\n<h2>Qué significa para el ahorrista</h2>\n<p>Con una inflación esperada de alrededor de 1,8% a 1,9% mensual, un plazo fijo necesita una tasa efectiva mensual parecida solo para no perder poder de compra. Antes de renovar, conviene mirar el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a>, revisar si el <a href=\"/plazo-fijo/le-gana-a-la-inflacion/\">plazo fijo le gana a la inflación</a> y compararlo con lo que pagan las <a href=\"/billeteras/\">billeteras virtuales</a>. El REM refleja lo que esperan los analistas, no es una proyección del BCRA ni una garantía. La decisión de qué hacer con los ahorros es de cada persona.</p>",
+   "datos_clave": [
+    [
+     "Inflación esperada noviembre",
+     "1,8%",
+     "+0,1 p.p. vs. REM de octubre"
+    ],
+    [
+     "Dólar mayorista dic-26",
+     "$1.616",
+     "+$26 vs. REM anterior"
+    ],
+    [
+     "TAMAR dic-26",
+     "24,0% TNA",
+     "1,97% efectivo mensual"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Inflación esperada según el REM de noviembre",
+    "descripcion": "Mediana de las respuestas del REM de noviembre de 2026, en porcentaje. Fuente: BCRA / Perfil.",
+    "sufijo": "%",
+    "items": [
+     [
+      "2026",
+      31.1
+     ],
+     [
+      "Próximos 12 meses",
+      23.5
+     ],
+     [
+      "2027",
+      23.2
+     ],
+     [
+      "2028",
+      17.1
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Qué es el REM?",
+     "Es una encuesta mensual del BCRA a consultoras y entidades financieras sobre inflación, dólar, tasas y actividad. Refleja expectativas, no proyecciones oficiales."
+    ],
+    [
+     "¿Cuándo se conoce la inflación de noviembre?",
+     "El INDEC la publica el martes 15 de diciembre de 2026. El REM espera 1,8%."
+    ],
+    [
+     "¿Cuánto esperan que valga el dólar en 2027?",
+     "La mediana del REM ubica el mayorista en $2.028 para diciembre de 2027."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "BCRA – Relevamiento de Expectativas de Mercado (REM)",
+     "url": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/"
+    },
+    {
+     "nombre": "Perfil – El mercado descuenta una economía estancada para este año y un dólar arriba de 2.000 en 2027",
+     "url": "https://www.perfil.com/economia/el-mercado-descuenta-una-economia-estancada-para-este-ano-y-un-dolar-arriba-de-2.000-en-2027-ady4g1d1e8Y3"
+    },
+    {
+     "nombre": "Perfil – REM del BCRA: el precio que le ponen a la inflación y al dólar 45 actores del mercado",
+     "url": "https://perfil.com/economia/rem-del-bcra-el-precio-que-le-ponen-a-la-inflacion-y-al-dolar-45-actores-del-mercado-a9fcc7k2dRuP"
+    }
+   ],
+   "relacionados": [
+    [
+     "/expectativas-de-mercado/",
+     "Expectativas de mercado (REM)"
+    ],
+    [
+     "/inflacion/2026/",
+     "Inflación 2026 mes a mes"
+    ]
+   ]
+  },
+  {
+   "slug": "riesgo-pais-cae-923-merval-sube-reservas-49251-fin-de-semana-largo-4-diciembre-2026",
+   "categoria": "mercado-argentino",
+   "titulo": "Riesgo país cae a 923 antes del fin de semana largo",
+   "h1": "El riesgo país bajó 6,2% hasta 923 puntos, rebotaron acciones y bonos y el BCRA sumó US$129 millones en diciembre",
+   "descripcion": "El 4/12 el riesgo país cayó 6,2% a 923 puntos, los ADRs subieron hasta 8,8% y el BCRA compró US$30 millones. Lunes 7 y martes 8 no abren los bancos.",
+   "resumen": "El viernes 4 de diciembre el riesgo país cerró en 923 puntos, su nivel más bajo en dos semanas, con rebote de acciones y bonos. El BCRA compró US$30 millones y las reservas llegaron a US$49.251 millones antes de un fin de semana largo.",
+   "publicado": "2026-12-06T08:55:00-03:00",
+   "modificado": "2026-12-06T08:55:00-03:00",
+   "cuerpo": "<p>El <strong>viernes 4 de diciembre de 2026</strong> el riesgo país cayó <strong>6,2%</strong> y cerró en <strong>923 puntos básicos</strong>, desde los 984 de la rueda anterior: es su nivel más bajo en dos semanas, después de haber superado los 1.000 puntos en ruedas previas. Las acciones argentinas rebotaron con fuerza, los bonos subieron y el Banco Central volvió a comprar dólares. Es la última rueda antes de un fin de semana largo: el lunes 7 es día no laborable y el martes 8, feriado nacional.</p>\n\n<h2>Bonos y acciones: rebote generalizado</h2>\n<p>Entre los bonos en dólares, el <strong>GD35 subió 3,1%</strong>, el AE38 2,6% y el AL30 2,2%, según Diario Panorama. Perfil señaló mejoras de hasta 3,2% en los tramos más cortos. Cuando suben los precios de los bonos, baja el rendimiento que exige el mercado y, por eso, cae el riesgo país. Podés ver cómo se ubica este nivel en el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n<p>En la bolsa porteña, el <strong>S&amp;P Merval</strong> subió alrededor de 2,5% a 2,6% en pesos, según la fuente. En Wall Street los ADRs argentinos avanzaron hasta <strong>8,8%</strong>, encabezados por Grupo Supervielle, con subas también en Loma Negra y Banco Macro.</p>\n\n<h2>Dólar estable y compras del BCRA</h2>\n<p>En el Banco Nación el dólar oficial quedó en <strong>$1.595 para la compra y $1.645 para la venta</strong>, y el mayorista avanzó 0,2% hasta <strong>$1.621</strong>. El MEP se ubicó entre $1.654 y $1.660 y el contado con liquidación entre $1.750 y $1.755, según la fuente. Podés seguir las cotizaciones en <a href=\"/dolar/mep/\">dólar MEP hoy</a>.</p>\n<p>Según Perfil, el BCRA compró <strong>US$30 millones</strong> en la jornada y acumula <strong>US$129 millones</strong> en las primeras cuatro ruedas de diciembre. Las reservas brutas subieron US$85 millones y llegaron a <strong>US$49.251 millones</strong>. En el horizonte aparecen la revisión del acuerdo con el FMI, que el directorio trataría a mediados de diciembre con un desembolso de US$900 millones, y un programa del BID por US$6.000 millones.</p>\n\n<h2>Fin de semana largo: qué tener en cuenta</h2>\n<p>De acuerdo con Perfil, el <strong>lunes 7 de diciembre</strong> es un día no laborable con fines turísticos: habrá negociación en la bolsa pero sin liquidación, y los bancos no abren. El <strong>martes 8</strong> es feriado nacional por la Inmaculada Concepción, sin actividad bursátil ni bancaria. Si tenés un plazo fijo o un pago que vence esos días, conviene revisar con tu banco cuándo se acredita. Mientras tanto, las <a href=\"/billeteras/\">billeteras virtuales</a> siguen generando rendimiento diario.</p>\n\n<h2>Qué significa para tu bolsillo</h2>\n<p>La baja del riesgo país es una señal de menor desconfianza de los inversores, aunque el indicador sigue en niveles altos y fue muy volátil en las últimas semanas. Para el ahorrista en pesos, lo próximo a mirar es el dato de inflación de noviembre, que se conoce el 15 de diciembre: antes de renovar un depósito sirve comparar el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> con la <a href=\"/expectativas-de-mercado/\">inflación esperada</a> y la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>. La decisión de qué hacer con los ahorros es de cada persona.</p>",
+   "datos_clave": [
+    [
+     "Riesgo país",
+     "923 pb",
+     "-6,2% el 4/12, mínimo en dos semanas"
+    ],
+    [
+     "Compras del BCRA",
+     "US$129 M",
+     "Primeras cuatro ruedas de diciembre"
+    ],
+    [
+     "Reservas brutas",
+     "US$49.251 M",
+     "+US$85 M en el día"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Suba de los bonos en dólares el 4/12",
+    "descripcion": "Variación diaria en porcentaje del viernes 4 de diciembre de 2026. Fuente: Diario Panorama.",
+    "sufijo": "%",
+    "items": [
+     [
+      "GD35",
+      3.1
+     ],
+     [
+      "AE38",
+      2.6
+     ],
+     [
+      "AL30",
+      2.2
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Abren los bancos el lunes 7 de diciembre?",
+     "No. Es día no laborable con fines turísticos y los bancos cierran; el martes 8 es feriado nacional."
+    ],
+    [
+     "¿Cuánto cerró el riesgo país el 4 de diciembre?",
+     "Cerró en 923 puntos básicos, con una baja de 6,2% en el día."
+    ],
+    [
+     "¿Cuánto compró el BCRA en diciembre?",
+     "US$129 millones en las primeras cuatro ruedas del mes, según Perfil."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "Perfil – El riesgo país bajó a 923 puntos y el dólar volvió a $1645",
+     "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE"
+    },
+    {
+     "nombre": "iProfesional – El riesgo país cayó a su nivel más bajo en dos semanas",
+     "url": "https://www.iprofesional.com/finanzas/471093-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-dos-semanas-y-los-adr-rebotan-hasta-casi-8"
+    },
+    {
+     "nombre": "Diario Panorama – El riesgo país cayó a 923 puntos",
+     "url": "https://diariopanorama.com/noticia/575143/riesgo-pais-cayo-923-puntos-acciones-argentinas-subieron-hasta-casi-9porciento-wall-street"
+    }
+   ],
+   "relacionados": [
+    [
+     "/riesgo-pais/historico/",
+     "Riesgo país histórico"
+    ],
+    [
+     "/dolar/mep/",
+     "Dólar MEP hoy"
+    ]
+   ]
+  },
   {
    "slug": "bcra-compra-61-millones-99-diciembre-reservas-49166-3-diciembre-2026",
    "categoria": "mercado-argentino",
