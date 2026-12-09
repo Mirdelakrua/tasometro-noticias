@@ -1,6 +1,111 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "noticias": [
+  {
+   "slug": "mercados-reabren-9-diciembre-2026-fed-inflacion-indec-15-fmi",
+   "categoria": "mercado-argentino",
+   "titulo": "Mercados reabren: semana con Fed, INDEC y FMI",
+   "h1": "Tras el feriado, el mercado reabre el 9 de diciembre con la Fed, la inflación del INDEC y el FMI en agenda",
+   "descripcion": "El mercado reabre el 9/12 tras el feriado con el MEP en $1.658,85. Hoy decide la Fed, el 15 el INDEC da la inflación y el FMI trata US$900 millones.",
+   "resumen": "Tras el fin de semana largo, el mercado vuelve a operar el 9 de diciembre con el MEP en $1.658,85. Hoy decide la Fed y el martes 15 el INDEC publica la inflación de noviembre.",
+   "publicado": "2026-12-09T08:45:00-03:00",
+   "modificado": "2026-12-09T08:45:00-03:00",
+   "cuerpo": "<p>Este <strong>miércoles 9 de diciembre de 2026</strong> el mercado argentino vuelve a operar con normalidad después del fin de semana largo: el lunes 7 fue día no laborable, con negociación bursátil pero sin liquidación de operaciones y con los bancos cerrados, y el martes 8 fue feriado nacional. En la jornada del lunes, el <strong>dólar MEP</strong> cerró en <strong>$1.658,85</strong> y el <strong>blue</strong> se mantuvo en <strong>$1.655</strong>, según iProUP. La semana que arranca hoy trae tres datos que pueden mover las tasas y el dólar: la decisión de la Reserva Federal (hoy), la inflación de noviembre del INDEC (martes 15) y la reunión del directorio del FMI (mediados de mes).</p>\n\n<h2>Cómo quedó el dólar durante el feriado</h2>\n<p>Con poco volumen, las cotizaciones casi no se movieron el lunes 7. Según iProUP, el oficial minorista terminó en <strong>$1.643,94</strong>, el mayorista en <strong>$1.621</strong> (+$2), el MEP en $1.658,85 (+$3,69) y el contado con liquidación en <strong>$1.760,30</strong>. El dólar tarjeta quedó en $2.138,50. El viernes 4, última rueda completa, Perfil había informado el oficial en $1.645, el MEP en $1.654 y el CCL en $1.755. Podés seguir las cotizaciones en <a href=\"/dolar/mep/\">dólar MEP hoy</a>.</p>\n<p>En el mercado de deuda, el riesgo país quedó en torno a los <strong>942 puntos</strong> el lunes, según iProUP, por encima de los 923 con los que había cerrado el viernes 4, con bajas en los bonos en dólares que operaron en Wall Street. Para ver ese nivel en perspectiva, consultá el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n\n<h2>Hoy decide la Fed: se espera una suba de tasas</h2>\n<p>La Reserva Federal de Estados Unidos termina hoy su última reunión del año. Según El Dinero y Demócrata, el mercado da prácticamente por hecho una <strong>suba de 25 puntos básicos</strong>, que llevaría la tasa del rango actual de 3,75%-4% a <strong>4%-4,25%</strong>; una suba de 50 puntos se considera poco probable. Cuando la tasa de Estados Unidos sube, el dólar suele fortalecerse en el mundo y los inversores piden más rendimiento a países como la Argentina, algo que puede presionar sobre los bonos y el riesgo país.</p>\n\n<h2>Martes 15: la inflación de noviembre</h2>\n<p>El INDEC publicará el índice de precios de noviembre el <strong>martes 15 de diciembre a las 16 horas</strong>, junto con las canastas básicas, según Canal 26 y Perfil. El dato anterior, el de octubre, fue <strong>2,2%</strong>, con un acumulado de 26,3% en el año y 33,1% interanual. Los analistas del REM del BCRA esperan <strong>1,8%</strong> para noviembre. Podés revisar la serie mes a mes en <a href=\"/inflacion/2026/\">inflación 2026</a> y las proyecciones en <a href=\"/expectativas-de-mercado/\">expectativas de mercado</a>.</p>\n\n<h2>FMI y vencimientos de enero</h2>\n<p>El directorio del FMI se reunirá a mediados de diciembre para tratar la tercera revisión del acuerdo, que habilitaría un desembolso de <strong>US$900 millones</strong>, según La Capital de Mar del Plata y Perfil. Esos fondos llegarían semanas antes del pago de intereses de la deuda de enero; Perfil señala que el Tesoro debe comprarle al BCRA unos US$1.800 millones para esos pagos. Al viernes 4, las reservas brutas sumaban US$49.251 millones.</p>\n\n<h2>Qué significa para el ahorrista</h2>\n<ul>\n<li><strong>Plazos fijos que vencían en el feriado:</strong> se acreditan hoy. Si vas a renovar, conviene comparar antes en el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y en el de <a href=\"/billeteras/\">billeteras virtuales</a>, porque las tasas difieren entre entidades.</li>\n<li><strong>Dato de inflación:</strong> el 15 de diciembre sabrás si la tasa de tu plazo fijo le ganó a los precios de noviembre; podés hacer la cuenta comparando la tasa mensual con el dato del INDEC</li>\n<li><strong>Dólar:</strong> una Fed más dura y la volatilidad de los bonos pueden mover las cotizaciones financieras. Para ver qué espera el mercado, mirá la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>.</li>\n</ul>\n<p>Estos datos sirven para entender el contexto; la decisión de qué hacer con los ahorros es de cada persona.</p>",
+   "datos_clave": [
+    [
+     "Dólar MEP (7/12)",
+     "$1.658,85",
+     "Cierre del lunes no laborable, según iProUP"
+    ],
+    [
+     "Fed (9/12)",
+     "4%-4,25%",
+     "Rango esperado si sube 25 puntos básicos"
+    ],
+    [
+     "IPC noviembre",
+     "Martes 15/12, 16 h",
+     "El REM espera 1,8%"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Dólar el lunes 7 de diciembre de 2026",
+    "descripcion": "Cotizaciones de cierre según iProUP (pesos por dólar).",
+    "sufijo": "",
+    "items": [
+     [
+      "Mayorista",
+      1621
+     ],
+     [
+      "Oficial minorista",
+      1643.94
+     ],
+     [
+      "Blue",
+      1655
+     ],
+     [
+      "MEP",
+      1658.85
+     ],
+     [
+      "CCL",
+      1760.3
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Cuándo se conoce la inflación de noviembre de 2026?",
+     "El INDEC la publica el martes 15 de diciembre a las 16 horas."
+    ],
+    [
+     "¿Qué decide hoy la Reserva Federal?",
+     "El mercado espera una suba de 25 puntos básicos que llevaría la tasa al rango de 4% a 4,25%."
+    ],
+    [
+     "¿Cuándo se acreditan los plazos fijos que vencían en el feriado?",
+     "Los que vencían el lunes 7 o el martes 8 se acreditan el miércoles 9, primer día hábil."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "iProUP – Precio del dólar hoy, lunes 7 de diciembre",
+     "url": "https://www.iproup.com/finanzas/73772-precio-dolar-hoy-a-cuanto-cerro-el-billete-este-lunes-7-de-diciembre"
+    },
+    {
+     "nombre": "Perfil – El riesgo país baja y el dólar vuelve a $1.645 antes de los feriados",
+     "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE"
+    },
+    {
+     "nombre": "Canal 26 – El INDEC se prepara para difundir la inflación de noviembre",
+     "url": "https://www.canal26.com/economia/2026/12/06/tras-el-22-de-octubre-el-indec-se-prepara-para-difundir-la-inflacion-de-noviembre-que-estiman-los-analistas/"
+    },
+    {
+     "nombre": "El Dinero – La Fed se encamina a una segunda subida de tipos en 2026",
+     "url": "https://eldinero.com.do/391056/la-fed-se-encamina-a-una-segunda-subida-de-tipos-de-interes-en-2026/"
+    },
+    {
+     "nombre": "Demócrata – Los inversores prevén que la Fed eleve 25 puntos los tipos",
+     "url": "https://www.democrata.es/economia/los-inversores-preven-que-la-fed-eleve-25-puntos-los-tipos-de-interes-en-su-ultima-cita-del-ano/"
+    },
+    {
+     "nombre": "La Capital MdP – El FMI se reunirá a mediados de diciembre",
+     "url": "https://www.lacapitalmdp.com/el-fmi-se-reunira-a-mediados-de-diciembre-para-habilitar-el-desembolso-de-us-900-millones-a-la-argentina/"
+    }
+   ],
+   "relacionados": [
+    [
+     "/plazo-fijo/",
+     "Ranking de plazo fijo"
+    ],
+    [
+     "/inflacion/2026/",
+     "Inflación 2026 mes a mes"
+    ]
+   ]
+  },
   {
    "slug": "aguinaldo-diciembre-2026-fecha-limite-18-24-calculo-jubilados",
    "categoria": "tasas",
