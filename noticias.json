@@ -1,6 +1,107 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "noticias": [
+  {
+   "slug": "fed-sube-tasa-4-4-25-riesgo-pais-911-dolar-1650-9-diciembre-2026",
+   "categoria": "mercado-internacional",
+   "titulo": "La Fed subió la tasa a 4%-4,25%: riesgo país 911",
+   "h1": "La Fed subió la tasa al rango de 4% a 4,25% y el riesgo país volvió a superar los 900 puntos",
+   "descripcion": "La Fed subió la tasa 25 puntos al 4%-4,25% el 9/12 y anticipa más alzas en 2027. El riesgo país cerró en 911 y el dólar oficial en $1.650. Qué cambia.",
+   "resumen": "La Reserva Federal subió la tasa 25 puntos básicos, al rango de 4% a 4,25%, y proyecta más alzas en 2027. En la Argentina, el riesgo país cerró en 911 puntos y el dólar oficial en $1.650.",
+   "publicado": "2026-12-10T09:30:00-03:00",
+   "modificado": "2026-12-10T09:30:00-03:00",
+   "cuerpo": "<p>La Reserva Federal de Estados Unidos (Fed) subió su tasa de referencia 25 puntos básicos el <strong>miércoles 9 de diciembre de 2026</strong> y la dejó en un rango de <strong>4% a 4,25%</strong>. La decisión fue unánime (12 votos a 0) y es la segunda suba del año. En la Argentina, ese mismo día el <a href=\"/riesgo-pais/\">riesgo país</a> volvió a superar los 900 puntos: cerró en 911, 13 unidades más que en la rueda anterior.</p>\n<h2>Qué decidió la Fed</h2>\n<p>Con esta suba, la tasa pasa del rango de 3,75% a 4% que regía desde octubre al de 4% a 4,25%. En la reunión de octubre, Lisa Cook y Beth Hammack habían votado por subir; esta vez el comité votó en bloque. En su comunicado, la Fed sostuvo que la inflación sigue elevada y que la medida ayudará a que vuelva a tiempo a la meta de 2%.</p>\n<p>Lo que más miró el mercado fueron las proyecciones: la mediana de los funcionarios ubica la tasa en <strong>4,6% a fines de 2027</strong> (en septiembre la ubicaba en 4,1%), lo que implica al menos dos subas más el año próximo. La próxima reunión está prevista para el 26 y 27 de enero de 2027.</p>\n<h2>Cómo reaccionó el mercado argentino</h2>\n<ul>\n<li><strong>Riesgo país:</strong> cerró en 911 puntos según el índice de JP Morgan, contra 898 de la rueda previa. Rava Bursátil lo ubicó en 916.</li>\n<li><strong>Acciones:</strong> el Merval subió 2,3% en pesos, hasta 83.775 puntos, según Infobae. En Wall Street se destacaron Edenor (+3,8%), Tenaris (+3,5%) y TGS (+3,4%).</li>\n<li><strong>Reservas:</strong> el BCRA compró US$65 millones, su cuarta rueda seguida con compras, y acumula US$194 millones en diciembre. Las reservas brutas quedaron en torno a US$49.322 millones.</li>\n</ul>\n<p>Si querés ver cómo viene la serie, en el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a> está la evolución completa de 2026.</p>\n<h2>El dólar, estable dentro de la banda</h2>\n<p>El dólar oficial minorista del Banco Nación cerró a $1.650 (+$5) y el mayorista a $1.625 (+$4). El blue terminó en $1.675, el <a href=\"/dolar/mep/\">dólar MEP</a> en torno a $1.659 y el contado con liquidación cerca de $1.754, con una brecha por debajo del 8%. El techo de la banda cambiaria está en $2.001,72, unos 18,8% por encima del mayorista. Para ver qué espera el mercado de acá a fin de año, podés mirar la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>.</p>\n<h2>Qué significa para el ahorrista</h2>\n<p>Cuando la Fed sube tasas, los bonos del Tesoro de EE.UU. pagan más y los activos de países emergentes como la Argentina tienen que ofrecer más rendimiento para atraer inversores. Por eso el riesgo país suele subir en estos días. Para quien ahorra en pesos, el efecto es más indirecto: puede pesar sobre el costo de financiamiento del país y, con el tiempo, sobre las tasas locales.</p>\n<p>Si tenés pesos para colocar, conviene comparar el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> con los rendimientos de las <a href=\"/billeteras/\">billeteras virtuales</a> y con lo que espera el mercado en las <a href=\"/expectativas-de-mercado/\">expectativas del REM</a>. El próximo dato clave local es la inflación de noviembre, que el INDEC publica el martes 15 de diciembre. Ninguno de estos números es una recomendación: la decisión es de cada persona según sus plazos y objetivos.</p>",
+   "datos_clave": [
+    [
+     "Tasa de la Fed",
+     "4% a 4,25%",
+     "Suba de 25 pb, unánime (9/12)"
+    ],
+    [
+     "Riesgo país (9/12)",
+     "911 puntos",
+     "+13 frente a la rueda previa"
+    ],
+    [
+     "Dólar oficial BNA (9/12)",
+     "$1.650",
+     "Subió $5 en el día"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Dólar el miércoles 9 de diciembre de 2026",
+    "descripcion": "Cotizaciones de cierre según BAE Negocios (pesos por dólar).",
+    "sufijo": "",
+    "items": [
+     [
+      "Mayorista",
+      1625
+     ],
+     [
+      "Oficial BNA",
+      1650
+     ],
+     [
+      "MEP",
+      1659
+     ],
+     [
+      "Blue",
+      1675
+     ],
+     [
+      "CCL",
+      1754
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Cuánto subió la tasa la Fed en diciembre de 2026?",
+     "25 puntos básicos, al rango de 4% a 4,25%, por decisión unánime del 9 de diciembre."
+    ],
+    [
+     "¿Cómo afecta la suba de la Fed al riesgo país?",
+     "Suele presionarlo hacia arriba: el 9 de diciembre cerró en 911 puntos, 13 más que la rueda anterior."
+    ],
+    [
+     "¿Qué espera la Fed para 2027?",
+     "La mediana de sus funcionarios ubica la tasa en 4,6% a fines de 2027, es decir, al menos dos subas más."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae – El riesgo país volvió a superar los 900 puntos tras el aumento de tasas de la Fed",
+     "url": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/"
+    },
+    {
+     "nombre": "Yahoo Finanzas – La Fed sube sus tasas un cuarto de punto, a entre 4% y 4.25%",
+     "url": "https://es-us.finanzas.yahoo.com/noticias/fed-sube-tasas-cuarto-punto-191400568.html"
+    },
+    {
+     "nombre": "Diario Río Negro – La Reserva Federal subió la tasa y proyecta al menos dos aumentos más",
+     "url": "https://www.rionegro.com.ar/mundo/reserva-federal-subio-la-tasa-al-41-y-anticipo-mas-alzas-pese-a-trump-4831257/"
+    },
+    {
+     "nombre": "BAE Negocios – El BCRA sostiene las compras de divisas con un dólar en alza",
+     "url": "https://www.baenegocios.com/finanzas/el-bcra-sostiene-las-compras-de-divisas-con-un-dolar-en-alza-y-la-brecha-contenida/"
+    },
+    {
+     "nombre": "AM del Plata – El riesgo país cerró en 911 unidades",
+     "url": "https://amdelplata.com/el-riesgo-pais-cerro-en-911-unidades-en-una-jornada-marcada-por-el-ajuste-de-la-reserva-federal/"
+    }
+   ],
+   "relacionados": [
+    [
+     "/riesgo-pais/historico/",
+     "Riesgo país histórico"
+    ],
+    [
+     "/dolar/proyeccion/",
+     "Proyección del dólar"
+    ]
+   ]
+  },
   {
    "slug": "mercados-reabren-9-diciembre-2026-fed-inflacion-indec-15-fmi",
    "categoria": "mercado-argentino",
