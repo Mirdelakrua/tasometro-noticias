@@ -1,6 +1,99 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "noticias": [
+  {
+   "slug": "dolar-blue-1700-riesgo-pais-973-14-diciembre-2026-antes-inflacion-indec",
+   "categoria": "dolar",
+   "titulo": "Dólar blue a $1.700 y riesgo país en 973 puntos",
+   "h1": "El dólar blue subió a $1.700 y el riesgo país trepó a 973 puntos en la previa del dato de inflación de noviembre",
+   "descripcion": "El 14/12 el blue subió $20 a $1.700 y el riesgo país saltó 33 puntos a 973. El oficial quedó en $1.655. Hoy el INDEC publica la inflación de noviembre.",
+   "resumen": "El lunes 14 de diciembre el dólar blue subió 1,20% hasta $1.700 y el riesgo país escaló a 973 puntos, su cuarta suba seguida. El oficial no se movió y el mercado espera el dato de inflación de noviembre.",
+   "publicado": "2026-12-15T08:55:00-03:00",
+   "modificado": "2026-12-15T08:55:00-03:00",
+   "cuerpo": "<p>El <strong>dólar blue subió $20 el lunes 14 de diciembre de 2026 y cerró a $1.700</strong> para la venta, un alza de 1,20%. En la misma rueda, el <strong>riesgo país escaló 33 puntos hasta los 973 puntos básicos</strong>, después de abrir en 940 y tocar un máximo de 979 durante el día. El dólar oficial minorista, en cambio, quedó sin cambios en $1.655 en el Banco Nación.</p>\n<h2>Cómo cerraron los distintos dólares el 14 de diciembre</h2>\n<p>La suba se concentró en el mercado informal y, en menor medida, en los dólares financieros. Estos fueron los valores de venta al cierre:</p>\n<table>\n<tr><th>Dólar</th><th>Venta</th><th>Variación</th></tr>\n<tr><td>Oficial (Banco Nación)</td><td>$1.655</td><td>Sin cambios</td></tr>\n<tr><td>Blue</td><td>$1.700</td><td>+1,20%</td></tr>\n<tr><td>MEP</td><td>$1.672</td><td>+0,49%</td></tr>\n<tr><td>Contado con liquidación</td><td>$1.764</td><td>+0,02%</td></tr>\n<tr><td>Tarjeta</td><td>$2.151,50</td><td>—</td></tr>\n</table>\n<p>Con estos valores, la brecha entre el blue y el oficial quedó en torno al 2,7%. El MEP se ubicó apenas por encima del oficial. Si querés seguir la cotización día a día, podés ver el <a href=\"/dolar/mep/\">dólar MEP hoy</a>.</p>\n<h2>El riesgo país vuelve a acercarse a los 1.000 puntos</h2>\n<p>El indicador que elabora JP Morgan cerró en 973 puntos, en una jornada marcada por la debilidad de los bonos soberanos. Es la cuarta rueda seguida en alza: había cerrado en 911 puntos el 9 de diciembre, en 923 el 10 y en 940 el viernes 11. En cuatro ruedas sumó 62 puntos.</p>\n<p>Un riesgo país más alto significa que los inversores le piden más tasa a la Argentina para prestarle. Para el ahorrista común no tiene un efecto inmediato en el bolsillo, pero suele acompañar momentos de mayor cautela en el mercado. Podés comparar este nivel con el de otros momentos en el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n<h2>Por qué se movió el mercado: cautela antes del dato de inflación</h2>\n<p>Las crónicas de la rueda atribuyen el movimiento a la cautela de los inversores y a la búsqueda de cobertura cambiaria ante la incertidumbre económica. El mercado espera para este <strong>martes 15 de diciembre</strong> el índice de precios de noviembre que publica el INDEC.</p>\n<p>Ese dato es clave para saber si las tasas en pesos le ganaron o no a la inflación del mes. Podés repasar cómo viene el año en la página de <a href=\"/inflacion/2026/\">inflación 2026</a> y qué esperan los analistas en las <a href=\"/expectativas-de-mercado/\">expectativas de mercado del BCRA</a>.</p>\n<h2>Qué significa para el ahorrista</h2>\n<ul>\n<li><strong>Si comprás dólares por homebanking:</strong> el oficial no se movió, así que el precio para el minorista siguió en $1.655 más impuestos cuando corresponden.</li>\n<li><strong>Si comprás en el blue:</strong> pagaste $20 más que el viernes. La diferencia con el oficial sigue siendo chica, de alrededor de 2,7%.</li>\n<li><strong>Si tenés pesos:</strong> conviene comparar lo que pagan los bancos en el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y las <a href=\"/billeteras/\">cuentas remuneradas de billeteras</a> con el dato de inflación que se conoce hoy.</li>\n</ul>\n<p>Para tener una referencia de hacia dónde podría ir el tipo de cambio según los analistas, está la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>. Un día de suba no marca una tendencia, y la decisión de dolarizarse o quedarse en pesos es de cada persona según sus necesidades y plazos.</p>",
+   "datos_clave": [
+    [
+     "Dólar blue",
+     "$1.700",
+     "Cierre del 14/12, +1,20%"
+    ],
+    [
+     "Riesgo país",
+     "973 puntos",
+     "Cierre del 14/12, +33 puntos"
+    ],
+    [
+     "Dólar oficial BNA",
+     "$1.655",
+     "Minorista, sin cambios"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Riesgo país en las últimas cuatro ruedas",
+    "descripcion": "Cierre diario del índice de JP Morgan, en puntos básicos",
+    "sufijo": " pb",
+    "items": [
+     [
+      "9/12",
+      911
+     ],
+     [
+      "10/12",
+      923
+     ],
+     [
+      "11/12",
+      940
+     ],
+     [
+      "14/12",
+      973
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Cuánto cerró el dólar blue el 14 de diciembre?",
+     "Cerró a $1.680 para la compra y $1.700 para la venta, $20 más que el viernes (+1,20%)."
+    ],
+    [
+     "¿Cuánto subió el riesgo país?",
+     "Pasó de 940 a 973 puntos básicos, 33 puntos más, con un máximo de 979 durante la rueda."
+    ],
+    [
+     "¿Cambió el dólar oficial?",
+     "No. En el Banco Nación siguió en $1.605 para la compra y $1.655 para la venta."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "Diario Huarpe: subió el dólar blue a $1.700 y el riesgo país llegó a 973 puntos",
+     "url": "https://www.diariohuarpe.com/nota/subio-el-dolar-blue-a-1-700-y-el-riesgo-pais-llego-a-973-puntos-basicos-20261214183200"
+    },
+    {
+     "nombre": "Villa Mercedes Info: el dólar oficial cerró estable, pero el riesgo país escaló hasta los 973 puntos",
+     "url": "https://www.villamercedes.info/el-dolar-oficial-cerro-estable-pero-el-riesgo-pais-escalo-hasta-los-973-puntos/"
+    },
+    {
+     "nombre": "Diario Panorama: el dólar blue subió a $1.700 y el riesgo país volvió a acercarse a los 1.000 puntos",
+     "url": "https://www.diariopanorama.com/noticia/576232/dolar-blue-subio-1700-riesgo-pais-volvio-acercarse-1000-puntos"
+    },
+    {
+     "nombre": "El Litoral: así cerró el dólar en bancos, blue y MEP el lunes 14 de diciembre",
+     "url": "https://www.ellitoral.com/economia/dolar-dolarblue-dolarmep-cotizaciones-ahora-hoy-lunes-14-diciembre-valor-pesos_0_iQ59DKRMOO.html"
+    }
+   ],
+   "relacionados": [
+    [
+     "/riesgo-pais/historico/",
+     "Riesgo país histórico"
+    ],
+    [
+     "/dolar/proyeccion/",
+     "Proyección del dólar"
+    ]
+   ]
+  },
   {
    "slug": "fmi-directorio-semana-14-diciembre-2026-desembolso-900-millones-vencimiento-enero",
    "categoria": "mercado-argentino",
