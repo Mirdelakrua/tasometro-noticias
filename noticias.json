@@ -1,6 +1,192 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "noticias": [
+  {
+   "slug": "pbi-cae-1-6-tercer-trimestre-2026-recesion-tecnica-indec-inversion-11-3",
+   "categoria": "mercado-argentino",
+   "titulo": "El PBI cayó 1,6% en el tercer trimestre de 2026",
+   "h1": "El PBI cayó 1,6% en el tercer trimestre y la economía sumó dos trimestres en baja: qué cayó y qué significa para tus ahorros",
+   "descripcion": "Según el INDEC, el PBI bajó 1,6% en el tercer trimestre de 2026 y 1,3% interanual. Fue la segunda caída seguida; la inversión se hundió 11,3%.",
+   "resumen": "El INDEC informó el 16 de diciembre que el PBI cayó 1,6% desestacionalizado en el tercer trimestre de 2026, tras -1,0% en el segundo. La inversión fue lo que más bajó (-11,3% interanual).",
+   "publicado": "2026-12-18T08:43:00-03:00",
+   "modificado": "2026-12-18T08:43:00-03:00",
+   "cuerpo": "<p>El <strong>INDEC informó el miércoles 16 de diciembre de 2026 que el PBI cayó 1,6% en el tercer trimestre</strong> frente al segundo, en la serie desestacionalizada. Contra el mismo trimestre de 2025 la baja fue de <strong>1,3%</strong>. Como el segundo trimestre ya había retrocedido 1,0%, la economía encadenó <strong>dos trimestres seguidos de caída</strong>, el criterio que suele usarse para hablar de \"recesión técnica\".</p>\n<p>En lo que va del año, la actividad todavía acumula una suba de <strong>1,0%</strong> frente a los primeros nueve meses de 2025, pero el dato del tercer trimestre muestra que esa ventaja se viene achicando. El INDEC aclara que las cifras son preliminares.</p>\n<h2>Los números del informe</h2>\n<table>\n<tr><th>Período</th><th>Var. trimestral desest.</th><th>Var. interanual</th></tr>\n<tr><td>1er trimestre 2026</td><td>+0,7%</td><td>+2,4%</td></tr>\n<tr><td>2do trimestre 2026</td><td>-1,0%</td><td>+1,9%</td></tr>\n<tr><td>3er trimestre 2026</td><td>-1,6%</td><td>-1,3%</td></tr>\n</table>\n<p>La serie de tendencia-ciclo, que suaviza los vaivenes, marcó una baja de 0,2% en el trimestre.</p>\n<h2>Qué cayó y qué creció</h2>\n<p>Por el lado de la demanda, lo que más se hundió fue la <strong>inversión (formación bruta de capital fijo): -11,3% interanual y -4,1% contra el trimestre anterior</strong>. Adentro, la compra de maquinaria y equipo bajó 16,1% y la de equipo de transporte 20,4%. El <strong>consumo privado cayó 0,8% interanual</strong>, aunque subió 0,9% frente al segundo trimestre, y el consumo público retrocedió 3,9% interanual. Las importaciones bajaron 6,9% y las exportaciones subieron 1,2%.</p>\n<p>Por sectores, las mayores caídas interanuales fueron <strong>intermediación financiera (-5,8%)</strong>, <strong>industria manufacturera (-3,7%)</strong>, transporte y comunicaciones (-2,4%) y comercio (-2,3%). En el otro extremo crecieron <strong>pesca (+10,5%)</strong>, <strong>minas y canteras (+10,3%)</strong> y hoteles y restaurantes (+8,4%). La construcción quedó sin cambios.</p>\n<h2>Qué significa para tu bolsillo</h2>\n<p>Una economía que se achica suele traducirse en menos horas extra, paritarias más moderadas y más cautela de los bancos para prestar. Por eso conviene mirar con detalle la <a href=\"/inflacion/2026/\">inflación mensual de 2026</a>: en noviembre fue de 1,5%, la más baja del año, y el punto clave para cualquier ahorrista es si su plata rinde por encima de ese número.</p>\n<ul>\n<li>Si tenés pesos quietos, compará el <a href=\"/plazo-fijo/\">ranking de tasas de plazo fijo</a> y las <a href=\"/billeteras/\">billeteras virtuales que pagan rendimiento diario</a>.</li>\n<li>Si estás pensando en endeudarte, revisá el costo total en la <a href=\"/prestamos-personales/\">comparativa de préstamos personales</a> antes de firmar: con la actividad en baja, conviene que la cuota no dependa de ingresos inciertos.</li>\n<li>Para ver qué esperan los analistas para el dólar y la inflación de los próximos meses, está el resumen de <a href=\"/expectativas-de-mercado/\">expectativas de mercado del REM</a>.</li>\n</ul>\n<h2>Qué mirar en los próximos días</h2>\n<p>Según el calendario del INDEC, el <strong>lunes 21 de diciembre</strong> se publica el EMAE de octubre, que va a dar una primera pista de cómo arrancó el cuarto trimestre, y el <strong>martes 22</strong> el balance de pagos del tercer trimestre. Mientras tanto, el mercado sigue de cerca el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>, que esta semana volvió a moverse cerca de los 950 puntos. Qué hacer con los ahorros depende de los plazos y la situación de cada persona: la decisión es de cada uno.</p>",
+   "datos_clave": [
+    [
+     "PBI 3er trim. (vs 2do)",
+     "-1,6%",
+     "Desestacionalizado, INDEC 16/12"
+    ],
+    [
+     "PBI interanual",
+     "-1,3%",
+     "3er trimestre 2026 vs 2025"
+    ],
+    [
+     "Inversión",
+     "-11,3%",
+     "Formación bruta de capital fijo, interanual"
+    ]
+   ],
+   "grafico": {
+    "titulo": "PBI: variación trimestral desestacionalizada 2026",
+    "descripcion": "Variación de cada trimestre contra el anterior, según el INDEC (datos preliminares).",
+    "sufijo": "%",
+    "items": [
+     [
+      "1er trim.",
+      0.7
+     ],
+     [
+      "2do trim.",
+      -1.0
+     ],
+     [
+      "3er trim.",
+      -1.6
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Qué es la recesión técnica?",
+     "Es la forma habitual de llamar a dos trimestres consecutivos de caída del PBI desestacionalizado. El INDEC no usa el término, pero informó -1,0% y -1,6% en el segundo y tercer trimestre."
+    ],
+    [
+     "¿La economía crece o cae en 2026?",
+     "En los primeros nueve meses acumula una suba de 1,0% contra 2025, pero los dos últimos trimestres fueron negativos."
+    ],
+    [
+     "¿Cuándo sale el próximo dato de actividad?",
+     "El INDEC publica el EMAE de octubre el lunes 21 de diciembre de 2026."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "INDEC – Informe de avance del nivel de actividad, 3er trimestre 2026",
+     "url": "https://www.indec.gob.ar/uploads/informesdeprensa/pib_12_267EA6C16527.pdf"
+    },
+    {
+     "nombre": "A24",
+     "url": "https://www.a24.com/economia/el-pbi-cayo-16-el-tercer-trimestre-2026-y-se-confirmo-la-recesion-tecnica-n1626572"
+    },
+    {
+     "nombre": "Economis",
+     "url": "https://economis.com.ar/el-pbi-cayo-16-en-el-tercer-trimestre/"
+    },
+    {
+     "nombre": "INDEC – Calendario 2do semestre 2026",
+     "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
+    },
+    {
+     "nombre": "InvertirOnline – Noticias de mercado 16/12/2026",
+     "url": "https://www.invertironline.com/posts/reportes/rdm-noticiasdemercado-16-12-2026"
+    }
+   ],
+   "relacionados": [
+    [
+     "/expectativas-de-mercado/",
+     "Expectativas de mercado (REM)"
+    ],
+    [
+     "/riesgo-pais/historico/",
+     "Riesgo país histórico"
+    ]
+   ]
+  },
+  {
+   "slug": "salarios-octubre-2026-subieron-1-6-inflacion-2-2-indec-registrados",
+   "categoria": "inflacion",
+   "titulo": "Salarios: subieron 1,6% en octubre y perdieron con precios",
+   "h1": "Los salarios subieron 1,6% en octubre de 2026 y quedaron por debajo de la inflación de 2,2%: cómo le fue a cada sector",
+   "descripcion": "El INDEC informó que los salarios subieron 1,6% en octubre de 2026, contra una inflación de 2,2%. Los registrados ganaron 2,1% y los no registrados -0,2%.",
+   "resumen": "Según el INDEC, los salarios aumentaron 1,6% en octubre de 2026, por debajo del 2,2% de inflación. Los registrados subieron 2,1% y los no registrados cayeron 0,2%, con un rezago de cinco meses.",
+   "publicado": "2026-12-18T08:43:00-03:00",
+   "modificado": "2026-12-18T08:43:00-03:00",
+   "cuerpo": "<p>Los <strong>salarios subieron 1,6% en octubre de 2026</strong> según el índice de salarios que el <strong>INDEC publicó el miércoles 16 de diciembre</strong>. La inflación de ese mes había sido de <strong>2,2%</strong>, así que en promedio los ingresos <strong>perdieron poder de compra</strong> frente a los precios.</p>\n<p>La diferencia no fue pareja: los trabajadores registrados quedaron más cerca de la inflación que los no registrados, que incluso mostraron una baja en el mes.</p>\n<h2>Cómo le fue a cada sector</h2>\n<table>\n<tr><th>Sector</th><th>Octubre</th><th>Interanual</th><th>Acumulado 2026</th></tr>\n<tr><td>Índice total</td><td>1,6%</td><td>33,1%</td><td>28,7%</td></tr>\n<tr><td>Registrados (total)</td><td>2,1%</td><td>31,3%</td><td>26,4%</td></tr>\n<tr><td>Privados registrados</td><td>2,1%</td><td>31,2%</td><td>25,3%</td></tr>\n<tr><td>Sector público</td><td>2,1%</td><td>31,4%</td><td>28,7%</td></tr>\n<tr><td>No registrados</td><td>-0,2%</td><td>39,6%</td><td>37,1%</td></tr>\n</table>\n<p>Dentro del sector público, los estatales nacionales cobraron 1,8% más y los provinciales 2,1%. El acumulado se mide contra diciembre de 2025.</p>\n<h2>Ojo con el dato de los no registrados</h2>\n<p>El INDEC aclara en su nota metodológica que el índice de los trabajadores no registrados, que se arma con la Encuesta Permanente de Hogares, <strong>tiene un rezago de cinco meses</strong>. Por eso la caída de 0,2% no refleja necesariamente lo que pasó en octubre, y su suba interanual más alta tampoco: son datos que llegan con demora. Para comparar contra la inflación del mes, la referencia más directa son los registrados, que subieron 2,1% contra 2,2% de los precios.</p>\n<h2>Qué significa para el ahorrista</h2>\n<p>Cuando el sueldo corre apenas por detrás de los precios, cada peso que queda quieto pierde todavía más. Para ver mes a mes cómo vino el costo de vida está la <a href=\"/inflacion/2026/\">tabla de inflación 2026</a>; en noviembre el INDEC midió 1,5%, el dato más bajo del año, lo que podría aliviar la comparación en el próximo informe de salarios.</p>\n<ul>\n<li>Para el aguinaldo o el sueldo que no vas a usar enseguida, compará el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y chequeá si <a href=\"/plazo-fijo/le-gana-a-la-inflacion/\">el plazo fijo le gana a la inflación</a>.</li>\n<li>Si necesitás liquidez diaria, mirá qué pagan las <a href=\"/billeteras/\">cuentas remuneradas y billeteras</a>.</li>\n<li>Si querés anticipar cómo vienen los precios, el relevamiento de <a href=\"/expectativas-de-mercado/\">expectativas de mercado del BCRA</a> resume lo que esperan los analistas.</li>\n<li>Si estás pensando en un crédito para cubrir gastos de fin de año, compará el costo en la <a href=\"/prestamos-personales/\">guía de préstamos personales</a>.</li>\n</ul>\n<h2>Lo que viene</h2>\n<p>El próximo índice de salarios, el de noviembre, tendrá como referencia una inflación de 1,5%, más baja que la de octubre. Si las paritarias mantienen ritmos cercanos al 2% mensual, los registrados podrían recuperar algo de terreno, aunque eso recién se va a saber con el dato oficial. Cómo administrar el sueldo y los ahorros depende de la situación de cada persona: la decisión es de cada uno.</p>",
+   "datos_clave": [
+    [
+     "Salarios octubre",
+     "1,6%",
+     "Índice total, INDEC 16/12"
+    ],
+    [
+     "Inflación octubre",
+     "2,2%",
+     "IPC INDEC"
+    ],
+    [
+     "Registrados",
+     "2,1%",
+     "Privados y públicos"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Salarios en octubre de 2026 por sector",
+    "descripcion": "Variación mensual del índice de salarios del INDEC, contra una inflación de 2,2%.",
+    "sufijo": "%",
+    "items": [
+     [
+      "Total",
+      1.6
+     ],
+     [
+      "Privados registrados",
+      2.1
+     ],
+     [
+      "Sector público",
+      2.1
+     ],
+     [
+      "No registrados",
+      -0.2
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Los salarios le ganaron a la inflación en octubre?",
+     "No en promedio: el índice total subió 1,6% contra 2,2% de inflación. Los registrados subieron 2,1%."
+    ],
+    [
+     "¿Por qué los no registrados dieron negativo?",
+     "El INDEC aclara que ese índice tiene un rezago de cinco meses, por lo que no refleja solo lo ocurrido en octubre."
+    ],
+    [
+     "¿Cuánto subieron los salarios en el año?",
+     "El índice total acumula 28,7% desde diciembre de 2025; los privados registrados, 25,3%."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "INDEC – Índice de salarios, octubre 2026",
+     "url": "https://www.indec.gob.ar/uploads/informesdeprensa/salarios_12_26312C4331D3.pdf"
+    },
+    {
+     "nombre": "Noticias NQN",
+     "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/16/364987-los-salarios-quedaron-por-debajo-de-la-inflacion-en-octubre-de-2026"
+    },
+    {
+     "nombre": "Minutouno",
+     "url": "https://www.minutouno.com/economia/los-salarios-perdieron-poder-adquisitivo-frente-la-inflacion-octubre-n6356695"
+    },
+    {
+     "nombre": "InvertirOnline – Noticias de mercado 16/12/2026",
+     "url": "https://www.invertironline.com/posts/reportes/rdm-noticiasdemercado-16-12-2026"
+    }
+   ],
+   "relacionados": [
+    [
+     "/inflacion/2026/",
+     "Inflación 2026 mes a mes"
+    ],
+    [
+     "/plazo-fijo/le-gana-a-la-inflacion/",
+     "¿El plazo fijo le gana a la inflación?"
+    ]
+   ]
+  },
   {
    "slug": "fmi-aprueba-tercera-revision-desembolso-900-millones-waiver-meta-fiscal-15-diciembre-2026",
    "categoria": "mercado-argentino",
