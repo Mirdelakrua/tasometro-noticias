@@ -1,6 +1,107 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "noticias": [
+  {
+   "slug": "riesgo-pais-805-puntos-cierre-semana-18-diciembre-2026-reservas-record-51574",
+   "categoria": "mercado-argentino",
+   "titulo": "Riesgo país cerró la semana en 805 puntos",
+   "h1": "El riesgo país bajó 135 puntos en la semana y cerró en 805: reservas en récord desde 2019 y qué significa para tus ahorros",
+   "descripcion": "El riesgo país cerró el 18 de diciembre en 805 puntos, el menor nivel desde octubre. Las reservas del BCRA tocaron US$51.574 millones, récord desde 2019.",
+   "resumen": "El riesgo país terminó el viernes 18 de diciembre en 805 puntos, con una baja semanal de 135 tras el aval del FMI y la renovación del swap con EE.UU. Las reservas brutas llegaron a US$51.574 millones, el nivel más alto desde 2019.",
+   "publicado": "2026-12-19T08:50:00-03:00",
+   "modificado": "2026-12-19T08:50:00-03:00",
+   "cuerpo": "<p>El <strong>riesgo país cerró el viernes 18 de diciembre de 2026 en 805 puntos básicos</strong>, 11 menos que el jueves (-1,3%). Durante la rueda llegó a perforar los 800 puntos (tocó un mínimo de 788) y después rebotó. En la semana acumuló una baja de <strong>135 puntos (-14,4%)</strong>, y según la agencia Noticias Argentinas quedó en su nivel más bajo desde fines de octubre.</p>\n<p>El movimiento se concentró en dos ruedas: el miércoles 16 el indicador bajó 70 puntos hasta 877, y el jueves 17 se desplomó 7% hasta 816. Para dimensionarlo: el martes 24 de noviembre había llegado a 1.094 puntos. Podés ver la serie completa en el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n<h2>Qué explicó la baja</h2>\n<p>Las notas de la semana atribuyen el alivio a tres noticias juntas: la <strong>aprobación de la tercera revisión del acuerdo con el FMI</strong>, que habilitó un nuevo desembolso; la <strong>renovación del swap de monedas con Estados Unidos por US$20.000 millones</strong>, tras la reunión del ministro Luis Caputo con el secretario del Tesoro Scott Bessent; y un repunte de las compras de dólares del Banco Central. Caputo aclaró en X que \"la plata del swap con USA es solo para el tipo de cambio\".</p>\n<p>El viernes también subieron las acciones: el <strong>S&amp;P Merval ganó 2,3% y cerró en 93.080 puntos</strong>, con una suba de 8,6% en lo que va de diciembre. En los bonos en dólares hubo mayoría de subas (AL35 +1,4%, AE38 +1,1%, AL29 +0,9%), aunque el AL30 cayó 1,2%.</p>\n<h2>Reservas en récord desde 2019 y compras por encima de la meta</h2>\n<p>El miércoles 16 el BCRA hizo su mayor compra diaria en dos meses: <strong>US$175 millones</strong>. El jueves 17 compró US$36 millones más y, según iProfesional, el acumulado del año llegó a <strong>US$17.002 millones</strong>, por encima del techo de US$17.000 millones que el equipo económico había planteado como escenario más optimista (el piso era de US$10.000 millones).</p>\n<p>Ese mismo jueves las <strong>reservas brutas subieron US$1.326 millones y llegaron a US$51.574 millones</strong> (dato provisorio), el nivel más alto desde septiembre de 2019. La suba se explicó sobre todo por el ingreso del desembolso del FMI, la suba del oro y movimientos de encajes.</p>\n<h2>Cómo quedó el dólar</h2>\n<p>Pese al clima más tranquilo en bonos, el dólar subió un poco el viernes. Según el cierre informado por Diario Río Negro con datos de Rava:</p>\n<ul>\n<li><strong>Oficial en el Banco Nación:</strong> $1.650 (+$5).</li>\n<li><strong>Mayorista:</strong> $1.624 (+0,3%).</li>\n<li><strong>MEP:</strong> $1.662,91 (+1,0%).</li>\n<li><strong>Contado con liquidación:</strong> $1.756,96 (-0,6%).</li>\n</ul>\n<p>La brecha entre el oficial y el MEP sigue siendo mínima, así que para quien compra para ahorrar la diferencia entre canales es chica. Podés seguir la cotización del <a href=\"/dolar/mep/\">dólar MEP hoy</a> y comparar con la <a href=\"/dolar/proyeccion/\">proyección del dólar</a> que arma el mercado.</p>\n<h2>Qué significa para tus ahorros</h2>\n<p>Un riesgo país más bajo indica que el mercado ve menos probabilidad de problemas para pagar la deuda. Eso suele traducirse en bonos más caros y, con el tiempo, en mejores condiciones de financiamiento para el Estado y las empresas. No cambia de un día para otro lo que paga tu banco, pero es parte del contexto que mueve las tasas.</p>\n<p>Para el ahorrista en pesos, el dato clave sigue siendo la comparación entre tasa e inflación. Con la inflación de noviembre en 1,5% y las expectativas del <a href=\"/expectativas-de-mercado/\">relevamiento de expectativas del BCRA</a> un poco más altas para diciembre, conviene revisar el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y chequear <a href=\"/plazo-fijo/le-gana-a-la-inflacion/\">qué plazos fijos le ganan a la inflación</a> antes de renovar. La próxima prueba es el vencimiento de deuda de enero, que el mercado sigue de cerca. La decisión de qué hacer con los ahorros es de cada persona.</p>",
+   "datos_clave": [
+    [
+     "Riesgo país",
+     "805 pb",
+     "Cierre del 18/12; -135 en la semana"
+    ],
+    [
+     "Reservas brutas",
+     "US$51.574 M",
+     "17/12, máximo desde sept. 2019"
+    ],
+    [
+     "Dólar MEP",
+     "$1.662,91",
+     "Cierre del 18/12, +1,0%"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Riesgo país: de 1.094 a 805 puntos",
+    "descripcion": "Cierres seleccionados del índice de JP Morgan, en puntos básicos.",
+    "sufijo": " pb",
+    "items": [
+     [
+      "24 nov",
+      1094
+     ],
+     [
+      "11 dic",
+      940
+     ],
+     [
+      "16 dic",
+      877
+     ],
+     [
+      "17 dic",
+      816
+     ],
+     [
+      "18 dic",
+      805
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿En cuánto cerró el riesgo país el 18 de diciembre de 2026?",
+     "En 805 puntos básicos, 11 menos que el jueves y 135 menos que el viernes anterior."
+    ],
+    [
+     "¿Por qué bajó el riesgo país esta semana?",
+     "Por la aprobación de la tercera revisión del FMI, la renovación del swap con EE.UU. y mayores compras de dólares del BCRA."
+    ],
+    [
+     "¿Cambia algo para mi plazo fijo?",
+     "No de forma inmediata. Lo importante es comparar la tasa de tu banco con la inflación esperada antes de renovar."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "Diario Río Negro: riesgo país y dólar del 18/12",
+     "url": "https://www.rionegro.com.ar/economia/riesgo-pais-y-dolar-hoy-el-indicador-perfora-los-800-puntos-y-el-oficial-cierra-en-1-650-4841703/"
+    },
+    {
+     "nombre": "Noticias Argentinas: el riesgo país cerró la semana en 805 puntos",
+     "url": "https://noticiasargentinas.com/economia/el-riesgo-pais-de-la-argentina-cerro-la-semana-en-805-puntos-basicos_a6b25a570384cc2f57cd25621"
+    },
+    {
+     "nombre": "Diario Río Negro: el riesgo país se desplomó 7% el 17/12",
+     "url": "https://www.rionegro.com.ar/economia/riesgo-pais-y-dolar-hoy-el-indicador-baja-a-859-puntos-y-el-mayorista-se-mantiene-en-1-618-4840326/"
+    },
+    {
+     "nombre": "iProfesional: el BCRA superó la meta máxima de compras y reservas en récord desde 2019",
+     "url": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026"
+    },
+    {
+     "nombre": "C5N: el BCRA realizó la mayor compra de dólares en dos meses",
+     "url": "https://www.c5n.com/economia/el-banco-central-realizo-la-mayor-compra-dolares-dos-meses-y-rozo-la-meta-anual-n257270"
+    }
+   ],
+   "relacionados": [
+    [
+     "/riesgo-pais/",
+     "Riesgo país hoy"
+    ],
+    [
+     "/dolar/proyeccion/",
+     "Proyección del dólar"
+    ]
+   ]
+  },
   {
    "slug": "pbi-cae-1-6-tercer-trimestre-2026-recesion-tecnica-indec-inversion-11-3",
    "categoria": "mercado-argentino",
