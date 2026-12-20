@@ -1,6 +1,107 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "noticias": [
+  {
+   "slug": "plazo-fijo-tasas-diciembre-2026-inflacion-1-5-bancos-24-por-ciento",
+   "categoria": "tasas",
+   "titulo": "Plazo fijo: qué bancos le ganan a la inflación del 1,5%",
+   "h1": "Plazo fijo en diciembre 2026: con inflación de 1,5%, qué bancos pagan 24% y cuáles quedan por debajo",
+   "descripcion": "Con la inflación de noviembre en 1,5%, los bancos que más pagan ofrecen 24% TNA a 30 días y los grandes entre 17% y 20,25%. Cuánto rinde $1 millón.",
+   "resumen": "Tras la inflación de noviembre de 1,5%, el plazo fijo a 30 días paga hasta 24% TNA en bancos medianos, mientras Santander, Galicia, BBVA y Ciudad quedan entre 17% y 18,5%, cerca o debajo del dato.",
+   "publicado": "2026-12-20T09:00:00-03:00",
+   "modificado": "2026-12-20T09:00:00-03:00",
+   "cuerpo": "<p>Con la <strong>inflación de noviembre en 1,5%</strong> (INDEC), la más baja de 2026, el plazo fijo tradicional volvió a ganarle a los precios en la mayoría de los bancos. Según los relevamientos de tasas publicados el <strong>16 de diciembre de 2026</strong>, las entidades que más pagan ofrecen <strong>24% de tasa nominal anual (TNA) a 30 días</strong>, mientras que varios bancos grandes quedan entre 17% y 18,5%, apenas en la línea del último dato de inflación o por debajo.</p>\n<p>Para empatar una inflación mensual de 1,5%, un plazo fijo a 30 días necesita una TNA de alrededor de <strong>18,25%</strong>. Por encima de ese número, el depósito le gana al último dato; por debajo, pierde poder de compra. Podés comparar todas las entidades en el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a>.</p>\n<h2>Los bancos que pagan 24% y los grandes</h2>\n<p>Las tasas más altas para clientes las ofrecen entidades medianas y chicas. Los bancos de mayor tamaño, donde está la mayor parte de los ahorristas, pagan bastante menos:</p>\n<table>\n<tr><th>Banco</th><th>TNA a 30 días</th><th>Rinde en 30 días (aprox.)</th></tr>\n<tr><td>Bica, CMF, Comercio, Meridian, Mariva, Reba</td><td>24%</td><td>1,97%</td></tr>\n<tr><td>Crédito Regional</td><td>23,75%</td><td>1,95%</td></tr>\n<tr><td>Provincia</td><td>21% (22% no clientes)</td><td>1,73%</td></tr>\n<tr><td>Nación y Macro</td><td>20,25%</td><td>1,66%</td></tr>\n<tr><td>Credicoop</td><td>20%</td><td>1,64%</td></tr>\n<tr><td>Santander</td><td>18,5%</td><td>1,52%</td></tr>\n<tr><td>Galicia</td><td>18,25%</td><td>1,50%</td></tr>\n<tr><td>ICBC</td><td>18,2%</td><td>1,50%</td></tr>\n<tr><td>BBVA y Ciudad</td><td>17%</td><td>1,40%</td></tr>\n</table>\n<p>El rendimiento a 30 días surge de dividir la TNA por 365 y multiplicarla por 30. Banco Voii aparecía con 23% en el relevamiento del 15 de diciembre. Las fichas de cada entidad están en <a href=\"/plazo-fijo/banco-macro/\">plazo fijo en Banco Macro</a>, <a href=\"/plazo-fijo/santander/\">plazo fijo en Santander</a>, <a href=\"/plazo-fijo/bbva/\">plazo fijo en BBVA</a> y <a href=\"/plazo-fijo/banco-voii/\">plazo fijo en Banco Voii</a>.</p>\n<h2>Cuánto rinde $1 millón</h2>\n<p>Según los cálculos publicados por Rankia el 16 de diciembre, <strong>$1.000.000 a 30 días</strong> deja unos <strong>$19.726 de interés al 24%</strong>, $17.260 al 21%, $16.644 al 20,25%, $15.205 al 18,5% y $13.973 al 17%. Entre el banco que más paga y BBVA o Ciudad hay una diferencia de casi $5.800 por cada millón en un solo mes.</p>\n<p>iProUP hizo la cuenta con $3.000.000: el rendimiento va de $36.986 en la tasa más baja de su relevamiento (15%) a $59.548 en la más alta (24,15%), una brecha de $22.562.</p>\n<h2>Le gana al dato de noviembre, pero diciembre suele ser más alto</h2>\n<p>La comparación cambia si se mira hacia adelante. Antes de conocerse el dato de noviembre, el Relevamiento de Expectativas de Mercado (REM) del BCRA proyectaba <strong>1,9% de inflación para diciembre</strong>. Con esa cifra, solo las tasas de alrededor de 23% o más quedarían por encima, y Rankia contaba ocho entidades en ese grupo al 16 de diciembre. Podés seguir las proyecciones en <a href=\"/expectativas-de-mercado/\">expectativas de mercado del REM</a>.</p>\n<h2>Qué tener en cuenta</h2>\n<ul>\n<li>Las tasas cambian seguido: las de esta nota son las informadas a mediados de diciembre y conviene confirmarlas en la web o la app del banco antes de constituir el depósito.</li>\n<li>Algunas entidades pagan distinto a clientes y no clientes, y los bancos chicos suelen pedir abrir una cuenta.</li>\n<li>Para plata que puede necesitarse antes de 30 días, las <a href=\"/billeteras/\">billeteras virtuales</a> con rendimiento diario son otra opción para comparar. La decisión es de cada persona.</li>\n</ul>",
+   "datos_clave": [
+    [
+     "TNA más alta a 30 días",
+     "24%",
+     "Bica, CMF, Comercio, Meridian, Mariva, Reba (16/12)"
+    ],
+    [
+     "TNA para empatar 1,5%",
+     "18,25%",
+     "Equivale a 1,5% en 30 días"
+    ],
+    [
+     "$1 millón al 24%",
+     "$19.726",
+     "Interés a 30 días según Rankia"
+    ]
+   ],
+   "grafico": {
+    "titulo": "TNA de plazo fijo a 30 días por banco",
+    "descripcion": "Tasas para clientes informadas el 16 de diciembre de 2026",
+    "sufijo": "%",
+    "items": [
+     [
+      "Bica / Reba",
+      24
+     ],
+     [
+      "Provincia",
+      21
+     ],
+     [
+      "Nación",
+      20.25
+     ],
+     [
+      "Macro",
+      20.25
+     ],
+     [
+      "Santander",
+      18.5
+     ],
+     [
+      "Galicia",
+      18.25
+     ],
+     [
+      "BBVA",
+      17
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Qué tasa necesita un plazo fijo para ganarle a una inflación de 1,5%?",
+     "Alrededor de 18,25% de TNA a 30 días, que equivale a 1,5% en el mes."
+    ],
+    [
+     "¿Cuánto rinde $1 millón a 30 días al 24%?",
+     "Unos $19.726 de interés, según los cálculos publicados el 16 de diciembre de 2026."
+    ],
+    [
+     "¿El plazo fijo le gana a la inflación esperada para diciembre?",
+     "El REM proyectaba 1,9% para diciembre: solo las tasas de alrededor de 23% o más quedarían por encima."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "Rankia - Plazo fijo diciembre 2026",
+     "url": "https://www.rankia.com.ar/noticias/entidades-bancarias/7584471-plazo-fijo-diciembre-2026-solo-5-bancos-ganan-inflacion"
+    },
+    {
+     "nombre": "MDZ - Plazo fijo e inflación: qué bancos ofrecen más de 1,5%",
+     "url": "https://mdzol.com/economia/2026/12/16/plazo-fijo-e-inflacion-que-bancos-ofrecen-un-rendimiento-mensual-superior-al-15-2002512.html"
+    },
+    {
+     "nombre": "iProUP - Cuánto rinde $3 millones a 30 días",
+     "url": "https://www.iproup.com/finanzas/73982-plazo-fijo-cuanto-rinde-3-millones-30-dias-tasas-bancos-diciembre-2026.amp"
+    }
+   ],
+   "relacionados": [
+    [
+     "/plazo-fijo/le-gana-a-la-inflacion/",
+     "Plazo fijo que le gana a la inflación"
+    ],
+    [
+     "/plazo-fijo/cuanto-rinde-1-millon/",
+     "Cuánto rinde $1 millón en plazo fijo"
+    ]
+   ]
+  },
   {
    "slug": "riesgo-pais-805-puntos-cierre-semana-18-diciembre-2026-reservas-record-51574",
    "categoria": "mercado-argentino",
