@@ -1,6 +1,95 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "noticias": [
+  {
+   "slug": "superavit-comercial-noviembre-2026-3259-millones-acumulado-27876-indec",
+   "categoria": "mercado-argentino",
+   "titulo": "Superávit comercial de USD 3.259 M en noviembre 2026",
+   "h1": "Superávit comercial de USD 3.259 millones en noviembre 2026: energía y agro empujan y el acumulado llega a USD 27.876 millones",
+   "descripcion": "El INDEC informó un superávit comercial de USD 3.259 millones en noviembre: exportaciones +13,1% por precios y energía +88%. El año acumula USD 27.876 M.",
+   "resumen": "La Argentina tuvo un superávit comercial de USD 3.259 millones en noviembre de 2026, según el INDEC, impulsado por mejores precios de exportación y por energía. En once meses el saldo positivo suma USD 27.876 millones.",
+   "publicado": "2026-12-22T09:00:00-03:00",
+   "modificado": "2026-12-22T09:00:00-03:00",
+   "cuerpo": "<p>La Argentina tuvo en <strong>noviembre de 2026</strong> un <strong>superávit comercial de USD 3.259 millones</strong>, según el informe de intercambio comercial que el INDEC difundió el <strong>18 de diciembre</strong>. Las exportaciones sumaron USD 9.202 millones (+13,1% interanual) y las importaciones USD 5.943 millones (+6,2%). En noviembre de 2025 el saldo había sido de USD 2.535 millones.</p>\n<h2>Los números de noviembre</h2>\n<table>\n<tr><th>Concepto</th><th>Noviembre 2026</th><th>Variación interanual</th></tr>\n<tr><td>Exportaciones</td><td>USD 9.202 millones</td><td>+13,1%</td></tr>\n<tr><td>Importaciones</td><td>USD 5.943 millones</td><td>+6,2%</td></tr>\n<tr><td>Intercambio total</td><td>USD 15.145 millones</td><td>+10,3%</td></tr>\n<tr><td>Saldo</td><td>USD 3.259 millones</td><td>Nov. 2025: USD 2.535 millones</td></tr>\n</table>\n<p>El salto exportador vino por precios y no por volumen: los <strong>precios de exportación subieron 24,1%</strong>, mientras que las <strong>cantidades cayeron 8,8%</strong>. Los términos del intercambio mejoraron 14,9%, lo que según el INDEC representó una ganancia de USD 1.102 millones en el mes. El organismo aclaró que el valor de las exportaciones de noviembre se estimó en forma provisoria, porque el 17,4% de la documentación aduanera estaba pendiente.</p>\n<h2>Energía y agro, los rubros que empujaron</h2>\n<p>El rubro <strong>combustibles y energía</strong> exportó USD 1.918 millones, un <strong>88,3% más</strong> que un año antes, con precios 58,7% más altos y cantidades 18,8% mayores. Las <strong>manufacturas de origen agropecuario</strong> fueron el rubro más grande, con USD 3.248 millones (+17,5%). En cambio, cayeron las manufacturas de origen industrial (USD 2.122 millones, -8,7%) y los productos primarios (USD 1.913 millones, -5,5%).</p>\n<p>Los cinco productos más vendidos fueron aceites crudos de petróleo (USD 1.365 millones), harina y pellets de soja (USD 1.051 millones), maíz (USD 675 millones), aceite de soja (USD 560 millones) y vehículos de carga (USD 416 millones): juntos explican el 44,2% de lo exportado. Del lado de las compras, crecieron los bienes de capital (+14,6%) y los bienes intermedios (+14,4%), y bajaron los vehículos de pasajeros (-20,8%).</p>\n<h2>El acumulado del año, tres veces más que en 2025</h2>\n<p>Entre enero y noviembre de 2026 el superávit llegó a <strong>USD 27.876 millones</strong>, contra USD 9.394 millones en el mismo período de 2025. Las exportaciones acumuladas sumaron USD 96.586 millones (+21,3%) y las importaciones USD 68.710 millones (-2,2%). Por socio, en noviembre hubo superávit con Estados Unidos (USD 505 millones) y la Unión Europea (USD 370 millones), y déficit con China (USD 685 millones) y Brasil (USD 185 millones).</p>\n<h2>Qué significa para el ahorrista</h2>\n<p>Un saldo comercial positivo implica que entran más dólares por comercio de los que salen, algo que el mercado sigue de cerca al evaluar la oferta de divisas y la capacidad de acumular reservas. Eso se refleja en variables como el <a href=\"/dolar/mayorista/\">dólar mayorista</a> y el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>, aunque no las determina por sí solo: también pesan la demanda de dólares para ahorro, los pagos de deuda y los flujos financieros.</p>\n<p>Para quien está decidiendo qué hacer con sus pesos, este dato es uno más entre varios. Podés ver qué esperan los analistas en las <a href=\"/expectativas-de-mercado/\">expectativas de mercado del REM</a> y en la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>, comparar el rendimiento en pesos en el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> o seguir el <a href=\"/dolar/mep/\">dólar MEP hoy</a>. Un punto a tener en cuenta: buena parte del superávit se explica por mejores precios, que pueden cambiar. La decisión es de cada persona según sus objetivos y plazos.</p>",
+   "datos_clave": [
+    [
+     "Saldo noviembre",
+     "USD 3.259 M",
+     "Nov. 2025: USD 2.535 M"
+    ],
+    [
+     "Exportaciones",
+     "USD 9.202 M",
+     "+13,1% interanual, precios +24,1%"
+    ],
+    [
+     "Acumulado ene-nov",
+     "USD 27.876 M",
+     "Ene-nov 2025: USD 9.394 M"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Exportaciones de noviembre 2026 por rubro",
+    "descripcion": "Millones de dólares, según el INDEC (18/12/2026)",
+    "sufijo": " M",
+    "items": [
+     [
+      "Manuf. agropecuarias",
+      3248
+     ],
+     [
+      "Manuf. industriales",
+      2122
+     ],
+     [
+      "Combustibles y energía",
+      1918
+     ],
+     [
+      "Productos primarios",
+      1913
+     ]
+    ]
+   },
+   "faqs": [
+    [
+     "¿Cuánto fue el superávit comercial de noviembre de 2026?",
+     "USD 3.259 millones, con exportaciones por USD 9.202 millones e importaciones por USD 5.943 millones, según el INDEC."
+    ],
+    [
+     "¿Por qué crecieron las exportaciones?",
+     "Por precios: subieron 24,1% mientras las cantidades cayeron 8,8%. Energía creció 88,3%."
+    ],
+    [
+     "¿Cuánto suma el superávit en 2026?",
+     "USD 27.876 millones entre enero y noviembre, frente a USD 9.394 millones en igual período de 2025."
+    ]
+   ],
+   "fuentes": [
+    {
+     "nombre": "INDEC - Intercambio comercial argentino, noviembre de 2026",
+     "url": "https://www.indec.gob.ar/uploads/informesdeprensa/ica_12_264501AB5F85.pdf"
+    },
+    {
+     "nombre": "Forbes Argentina - La Argentina acumuló un superávit comercial de US$ 27.876 millones",
+     "url": "https://www.forbesargentina.com/money/la-argentina-acumulo-superavit-comercial-us-27876-millones-primeros-once-meses-ano-n104896"
+    },
+    {
+     "nombre": "Diario Panorama - Superávit comercial de USD 3.259 millones en noviembre",
+     "url": "https://www.diariopanorama.com/noticia/576734/con-exportaciones-record-argentina-registro-superavit-comercial-usd-3259-millones-noviembre"
+    }
+   ],
+   "relacionados": [
+    [
+     "/dolar/proyeccion/",
+     "Proyección del dólar"
+    ],
+    [
+     "/riesgo-pais/historico/",
+     "Riesgo país histórico"
+    ]
+   ]
+  },
   {
    "slug": "billeteras-virtuales-tasas-diciembre-2026-fiwind-25-mercado-pago-19-7",
    "categoria": "tasas",
