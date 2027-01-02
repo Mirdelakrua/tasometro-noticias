@@ -1,6 +1,196 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "noticias": [
+    {
+      "slug": "monotributo-enero-2027-misma-cuota-nuevas-escalas-febrero-multas-arca-32-53",
+      "categoria": "inflacion",
+      "titulo": "Monotributo enero 2027: misma cuota, cambios en febrero",
+      "h1": "Monotributo en enero de 2027: se paga la misma cuota y las nuevas escalas llegan en febrero",
+      "descripcion": "En enero de 2027 el monotributo mantiene las cuotas de agosto: desde $49.527 en la A. Las escalas se ajustan en febrero y las multas de ARCA suben 32,53%.",
+      "resumen": "Los monotributistas pagan en enero de 2027 las mismas cuotas vigentes desde agosto de 2026, con vencimiento el 20 de enero. Las nuevas escalas, ajustadas por inflación, rigen desde el 1 de febrero, y la recategorización vence el 5 de febrero.",
+      "publicado": "2027-01-02T08:50:00-03:00",
+      "modificado": "2027-01-02T08:50:00-03:00",
+      "cuerpo": "<p>En <strong>enero de 2027</strong> los monotributistas pagan <strong>la misma cuota que desde agosto de 2026</strong>: desde <strong>$49.527,18</strong> en la categoría A hasta <strong>$1.614.446,04</strong> en la K de servicios, según la tabla de ARCA que publicaron Bloomberg Línea y La Nación. La cuota de enero vence el <strong>miércoles 20 de enero de 2027</strong>, y la tabla nueva, ajustada por inflación, empieza a regir el <strong>1 de febrero</strong>.</p>\n<h2>Cuánto se paga en enero</h2>\n<p>Estas son las cuotas mensuales vigentes hasta el 31 de enero, según Bloomberg Línea:</p>\n<table>\n<tr><th>Categoría</th><th>Servicios</th><th>Venta de bienes</th><th>Facturación máxima anual</th></tr>\n<tr><td>A</td><td>$49.527,18</td><td>$49.527,18</td><td>$12.009.410,45</td></tr>\n<tr><td>B</td><td>$56.379,08</td><td>$56.379,08</td><td>$17.595.182,74</td></tr>\n<tr><td>C</td><td>$66.020,12</td><td>$64.530,58</td><td>$24.670.494,31</td></tr>\n<tr><td>D</td><td>$84.612,93</td><td>$82.564,81</td><td>$30.628.651,43</td></tr>\n<tr><td>E</td><td>$119.811,45</td><td>$108.267,51</td><td>$36.028.231,33</td></tr>\n<tr><td>H</td><td>$522.706,68</td><td>$317.895,01</td><td>$81.924.660,37</td></tr>\n<tr><td>K</td><td>$1.614.446,04</td><td>$702.103,24</td><td>$126.610.838,75</td></tr>\n</table>\n<h2>Por qué cambia recién en febrero</h2>\n<p>Las escalas del monotributo se actualizan dos veces por año, en enero y julio, según el Decreto 661/2024, y los nuevos montos se aplican desde el primer día del mes siguiente, explicó La Nación. Por eso la nueva tabla rige desde el 1 de febrero de 2027.</p>\n<p>El porcentaje de ajuste todavía no está definido: depende de la inflación de diciembre de 2026, que el INDEC publicará en enero. Como referencia, la inflación fue de <strong>2,2% en octubre</strong> y <strong>1,5% en noviembre</strong>, con un acumulado de <strong>28,3%</strong> entre enero y noviembre de 2026. Podés seguir la serie completa en <a href=\"/inflacion/2026/\">inflación 2026 mes a mes</a> y estimar cuánto cambia un monto con la <a href=\"/inflacion/calculadora/\">calculadora de inflación</a>.</p>\n<h2>Fechas a agendar</h2>\n<ul>\n<li><strong>20 de enero:</strong> vence la cuota de enero, con los valores actuales.</li>\n<li><strong>1 de febrero:</strong> rige la nueva tabla de cuotas y topes de facturación.</li>\n<li><strong>5 de febrero:</strong> vence la recategorización semestral, que compara lo facturado entre el 1 de enero y el 31 de diciembre de 2026 con los nuevos topes.</li>\n</ul>\n<h2>Otros cambios que rigen desde el 1 de enero</h2>\n<p>Según La Nación, las <strong>multas de ARCA subieron 32,53%</strong> desde el 1 de enero de 2027, por la Resolución General 5924/2026, que aplica la variación de la UVA del año anterior. Además, desde el martes 5 de enero el saldo negativo máximo de la SUBE pasa de $1.200 a <strong>$2.000</strong>.</p>\n<h2>Qué significa para tu bolsillo</h2>\n<p>Enero es un mes sin aumento del monotributo, pero en febrero la cuota va a subir en línea con la inflación del segundo semestre. Si tenés pesos apartados para pagar impuestos, podés comparar cuánto rinden en el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> o en las <a href=\"/billeteras/\">billeteras virtuales con mejor tasa</a>, y revisar si un <a href=\"/plazo-fijo/le-gana-a-la-inflacion/\">plazo fijo le gana a la inflación</a>. La decisión es de cada persona; ante dudas sobre tu categoría, lo recomendable es consultar con un contador.</p>",
+      "datos_clave": [
+        [
+          "Cuota categoría A (enero)",
+          "$49.527,18",
+          "Igual que desde agosto de 2026"
+        ],
+        [
+          "Nueva tabla",
+          "1 de febrero",
+          "Recategorización vence el 5/2/2027"
+        ],
+        [
+          "Multas de ARCA",
+          "+32,53%",
+          "Desde el 1/1/2027, RG 5924/2026"
+        ]
+      ],
+      "grafico": {
+        "titulo": "Cuota mensual del monotributo en enero de 2027 (servicios)",
+        "descripcion": "Importe por categoría según la tabla de ARCA vigente desde agosto de 2026, publicada por Bloomberg Línea",
+        "sufijo": " $",
+        "items": [
+          [
+            "A",
+            49527.18
+          ],
+          [
+            "C",
+            66020.12
+          ],
+          [
+            "E",
+            119811.45
+          ],
+          [
+            "G",
+            230312.94
+          ],
+          [
+            "I",
+            963747.86
+          ],
+          [
+            "K",
+            1614446.04
+          ]
+        ]
+      },
+      "faqs": [
+        [
+          "¿Aumenta el monotributo en enero de 2027?",
+          "No. En enero se pagan las mismas cuotas que desde agosto de 2026; la nueva tabla rige desde el 1 de febrero."
+        ],
+        [
+          "¿Cuándo vence la cuota de enero?",
+          "El miércoles 20 de enero de 2027."
+        ],
+        [
+          "¿Cuándo hay que recategorizarse?",
+          "La recategorización semestral vence el viernes 5 de febrero de 2027 y toma lo facturado durante 2026."
+        ]
+      ],
+      "fuentes": [
+        {
+          "nombre": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/monotributo-2027-por-que-en-enero-se-paga-la-misma-cuota-y-cuando-llegan-las-nuevas-escalas-de-arca/"
+        },
+        {
+          "nombre": "La Nación (escalas del monotributo 2027)",
+          "url": "https://www.lanacion.com.ar/economia/cuales-son-las-nuevas-escalas-del-monotributo-2027-nid22122026/"
+        },
+        {
+          "nombre": "La Nación (lo que cambia desde el 1 de enero)",
+          "url": "https://www.lanacion.com.ar/economia/impuestos-multas-y-transporte-lo-que-cambia-en-la-economia-a-partir-de-manana-nid31122026/"
+        }
+      ],
+      "relacionados": [
+        [
+          "/inflacion/2026/",
+          "Inflación 2026 mes a mes"
+        ],
+        [
+          "/plazo-fijo/le-gana-a-la-inflacion/",
+          "¿El plazo fijo le gana a la inflación?"
+        ]
+      ]
+    },
+    {
+      "slug": "bcra-objetivos-2027-ratifica-bandas-por-inflacion-sin-meta-de-compras-reservas",
+      "categoria": "dolar",
+      "titulo": "BCRA 2027: sigue con bandas y no fija meta de compras",
+      "h1": "El BCRA ratificó las bandas cambiarias para 2027 pero no fijó una meta de compras de reservas",
+      "descripcion": "El BCRA publicó sus Objetivos 2027: las bandas del dólar siguen y se ajustan por inflación, pero no hay meta de compras. Qué cambia para el ahorrista.",
+      "resumen": "En su documento de objetivos para 2027, difundido el 30 de diciembre de 2026, el BCRA ratificó las bandas cambiarias indexadas por inflación y no puso un número a las compras de dólares. En 2026 había comprado cerca de US$17.000 millones.",
+      "publicado": "2027-01-02T08:45:00-03:00",
+      "modificado": "2027-01-02T08:45:00-03:00",
+      "cuerpo": "<p>El <strong>Banco Central (BCRA)</strong> difundió el <strong>miércoles 30 de diciembre de 2026</strong> su documento de <em>\"Objetivos y planes\"</em> de política monetaria, cambiaria, financiera y crediticia para 2027. La definición central: el <strong>esquema de bandas cambiarias sigue durante todo 2027</strong> y sus límites se actualizan por inflación, pero esta vez <strong>no se fijó una meta numérica de compras de dólares</strong>, según informaron Ámbito y Hoy Día.</p>\n<h2>Qué dice el BCRA sobre el dólar en 2027</h2>\n<p>De acuerdo con Hoy Día, los límites de la banda <em>\"se actualizarán de acuerdo con la inflación\"</em>. Para enero, el ajuste es de <strong>1,5%</strong>, en función del índice de precios de noviembre que publicó el INDEC. Según el cronograma que difundió El Cronista, el techo arranca en <strong>$2.036,79</strong> el 4 de enero y llega a <strong>$2.061,39</strong> el 29 de enero, mientras el piso baja de $681,74 a $673,48.</p>\n<p>Un detalle importante: esos límites corresponden al <strong>mercado mayorista</strong>, no al precio que paga una persona en el banco ni al <a href=\"/dolar/mep/\">dólar MEP hoy</a>. Como aclaró El Cronista, el nuevo techo <em>\"no significa que el dólar necesariamente alcanzará ese precio\"</em>. Para ver cómo se mueven los pronósticos, podés seguir la <a href=\"/dolar/proyeccion/\">proyección del dólar</a>.</p>\n<h2>Sin meta de compras: qué cambia frente a 2026</h2>\n<p>Para 2026 el BCRA se había puesto como objetivo comprar <strong>al menos US$10.000 millones</strong> en el mercado de cambios, y terminó con compras cercanas a <strong>US$17.000 millones</strong>, según Ámbito. Las reservas brutas subieron unos US$11.600 millones, hasta alrededor de <strong>US$52.765 millones</strong>.</p>\n<p>Para 2027, en cambio, <em>\"no se plasmaron números concretos\"</em>, señaló Ámbito. La acumulación de reservas dependerá de la demanda de pesos y de la liquidez del mercado cambiario, y el documento vincula el aumento de reservas también con la estrategia financiera del Tesoro. En paralelo, el BCRA mantendrá el control de los agregados monetarios como ancla para bajar la inflación, y la tasa de interés seguirá fluctuando según la oferta y la demanda.</p>\n<h2>El contexto: vencimientos y actividad</h2>\n<p>Según el material que citó Hoy Día, los vencimientos de deuda de 2027 superan los <strong>US$28.000 millones</strong>, un dato que explica por qué el mercado mira de cerca las reservas y el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>. El BCRA estima además un crecimiento de <strong>0,7% para 2026</strong>, frente a 5,1% en 2025, y prevé impulsar el crédito en pesos y en dólares al sector privado, con un nuevo Registro de Derechos de Cobro a implementar en un plazo máximo de seis meses.</p>\n<h2>Qué significa para el ahorrista</h2>\n<ul>\n<li><strong>Dólar:</strong> el techo de la banda sube cada mes al ritmo de la inflación pasada, así que el \"margen\" del tipo de cambio mayorista se amplía en pesos a lo largo del año.</li>\n<li><strong>Pesos:</strong> si la tasa se mueve con la oferta y la demanda, los rendimientos del <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y de las <a href=\"/billeteras/\">billeteras virtuales</a> pueden cambiar sin aviso; conviene compararlos con la inflación esperada en las <a href=\"/expectativas-de-mercado/\">expectativas de mercado</a>.</li>\n<li><strong>Reservas:</strong> sin una meta explícita, el ritmo de compras del BCRA será un dato a seguir semana a semana.</li>\n</ul>\n<p>Ninguno de estos datos es una recomendación: la decisión de en qué moneda o instrumento ahorrar es de cada persona, según sus plazos y su tolerancia al riesgo.</p>",
+      "datos_clave": [
+        [
+          "Ajuste de bandas enero",
+          "1,5%",
+          "Según el IPC de noviembre de 2026"
+        ],
+        [
+          "Techo 29/01/2027",
+          "$2.061,39",
+          "Mercado mayorista; piso $673,48"
+        ],
+        [
+          "Compras BCRA 2026",
+          "≈US$17.000 M",
+          "Meta era mínimo US$10.000 M; para 2027 no hay meta"
+        ]
+      ],
+      "grafico": {
+        "titulo": "Techo de la banda cambiaria en enero de 2027",
+        "descripcion": "Límite superior del mercado mayorista por fecha, según el cronograma publicado por El Cronista",
+        "sufijo": " $",
+        "items": [
+          [
+            "4 ene",
+            2036.79
+          ],
+          [
+            "11 ene",
+            2043.65
+          ],
+          [
+            "18 ene",
+            2050.53
+          ],
+          [
+            "25 ene",
+            2057.43
+          ],
+          [
+            "29 ene",
+            2061.39
+          ]
+        ]
+      },
+      "faqs": [
+        [
+          "¿Siguen las bandas cambiarias en 2027?",
+          "Sí. El BCRA las ratificó en su documento de objetivos para 2027 y sus límites se actualizan cada mes según la inflación."
+        ],
+        [
+          "¿El BCRA tiene meta de compra de dólares para 2027?",
+          "No. A diferencia de 2026, cuando la meta era de al menos US$10.000 millones, no fijó un número: dependerá de la demanda de pesos."
+        ],
+        [
+          "¿El techo de la banda es el precio del dólar en el banco?",
+          "No. Es un límite del mercado mayorista; el dólar minorista, el MEP y el CCL tienen sus propias cotizaciones."
+        ]
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/economia/dolar-el-ano-electoral-el-bcra-ratifico-las-bandas-cambiarias-pero-evito-fijar-una-meta-compras-n6361127"
+        },
+        {
+          "nombre": "Hoy Día Córdoba",
+          "url": "https://hoydia.com.ar/economia/bcra-bandas-meta-reservas/"
+        },
+        {
+          "nombre": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/por-disposicion-del-bcra-el-dolar-tendra-un-nuevo-techo-en-enero-como-se-actualizan-las-bandas-cambiarias/"
+        }
+      ],
+      "relacionados": [
+        [
+          "/dolar/proyeccion/",
+          "Proyección del dólar"
+        ],
+        [
+          "/expectativas-de-mercado/",
+          "Expectativas de mercado del REM"
+        ]
+      ]
+    },
     {
       "slug": "riesgo-pais-cierra-2026-801-puntos-sube-40-segundo-mas-alto-latinoamerica",
       "categoria": "mercado-argentino",
@@ -5545,196 +5735,6 @@
         [
           "/dolar/proyeccion/",
           "Proyección del dólar"
-        ]
-      ]
-    },
-    {
-      "slug": "inflacion-eeuu-octubre-2026-fed-suba-tasas-diciembre",
-      "categoria": "mercado-internacional",
-      "titulo": "Inflación de EE.UU. 0,4%: la Fed apunta a subir tasas",
-      "h1": "La inflación de Estados Unidos fue de 0,4% en octubre y el mercado da casi por segura una suba de tasas de la Fed en diciembre",
-      "descripcion": "La inflación de EE.UU. fue de 0,4% en octubre y el mercado da casi por segura una suba de la Fed el 9 de diciembre. Qué implica para el riesgo país.",
-      "resumen": "La inflación de Estados Unidos fue de 0,4% en octubre, por encima de lo esperado, y el mercado descuenta casi con certeza una suba de tasas de la Fed el 9 de diciembre. Qué puede implicar para Argentina.",
-      "publicado": "2026-11-11T08:48:07-03:00",
-      "modificado": "2026-11-11T08:48:07-03:00",
-      "cuerpo": "<p>La <strong>inflación de Estados Unidos fue de 0,4% en octubre</strong>, según el índice de precios al consumidor que se difundió el martes 10 de noviembre de 2026. El dato superó en una décima lo que esperaban los analistas (0,3%) y reforzó la expectativa de que la <strong>Reserva Federal (Fed) vuelva a subir la tasa de interés en su reunión del 9 de diciembre</strong>. Aunque es un dato de otro país, influye sobre el riesgo país, los bonos y el dólar en Argentina.</p>\n<h2>Qué mostró el dato de inflación</h2>\n<p>Según Infobae, la inflación subyacente —que excluye alimentos y energía— subió 0,3% mensual, por encima del 0,2% previsto. Es el tercer mes seguido con un índice general de al menos 0,4%: 0,4% en agosto, 0,6% en septiembre y 0,4% en octubre. Esta vez no se publicó la variación interanual, porque el cierre del gobierno federal de 2025 impidió relevar precios en octubre del año pasado; en septiembre la interanual había sido de 3,7%.</p>\n<ul>\n<li><strong>Energía:</strong> subió 0,7%, contra 5,2% en septiembre.</li>\n<li><strong>Vivienda:</strong> aumentó 0,3% y explicó más del 30% de la suba del mes.</li>\n<li><strong>Nafta y electricidad:</strong> 1% y 0,9%, respectivamente.</li>\n</ul>\n<p>Perfil, con cálculos de Bloomberg, señaló que la inflación subyacente anualizada de los últimos tres meses llega a 3,7%. También recordó que el gobernador de la Fed Christopher Waller había dicho que un dato subyacente de 0,3% o más podía llevar a pensar en un ajuste mayor, de medio punto.</p>\n<h2>Qué espera el mercado de la Fed</h2>\n<p>La Fed tiene hoy su tasa en un rango de <strong>3,75% a 4%</strong>, luego de subirla 0,25 puntos el 16 de septiembre y de mantenerla en octubre con una votación de 10 a 2. Según la herramienta FedWatch de CME Group citada por Infobae, después del dato la probabilidad de al menos una suba de 0,25 puntos en diciembre pasó a ser prácticamente total, y la de una suba de 0,5 puntos superó el 10%.</p>\n<p>La reacción fue inmediata: el rendimiento del bono del Tesoro a 2 años subió casi 19 puntos básicos, hasta 4,736%, su mayor alza diaria desde abril de 2025. En Wall Street, el martes 10 el Dow Jones cayó 0,30%, el S&amp;P 500 0,38% y el Nasdaq 0,74%.</p>\n<h2>Por qué le importa a un ahorrista argentino</h2>\n<p>Cuando las tasas en Estados Unidos suben, los bonos del Tesoro estadounidense ofrecen más rendimiento sin riesgo, y los inversores suelen exigir más a los países emergentes para prestarles. Eso tiende a presionar sobre los bonos argentinos y el <a href=\"/riesgo-pais/\">riesgo país</a>, que a su vez influye en el costo de financiamiento del país y en el clima del mercado cambiario.</p>\n<p>Por ahora, el efecto local fue acotado. Con el mercado porteño cerrado por los feriados del lunes 9 y el martes 10, el riesgo país bajó a 853 puntos el martes, 2,29% menos que la rueda previa, según Infobae, mientras los bonos subieron 0,36% en promedio. Los ADRs, en cambio, cerraron mayormente en baja, con caídas de 2,13% en YPF y 1,65% en Grupo Galicia. Podés seguir la evolución en el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a>.</p>\n<h2>Qué mirar desde hoy</h2>\n<p>El mercado local reabre este miércoles 11, aunque con un detalle: en Estados Unidos es feriado por el Día de los Veteranos. Las bolsas de Nueva York operan, pero el mercado de bonos del Tesoro permanece cerrado, y Infobae indica que la normalización de las referencias externas se espera para el jueves 12.</p>\n<p>Para quien ahorra en pesos o en dólares, conviene mirar tres cosas: el <a href=\"/dolar/mep/\">dólar MEP hoy</a>, que vuelve a cotizar tras los feriados; la <a href=\"/dolar/proyeccion/\">proyección del dólar</a> y las <a href=\"/expectativas-de-mercado/\">expectativas de mercado del REM</a>, para tener una referencia de mediano plazo; y si tenés dólares invertidos, cómo se comportan los <a href=\"/fondos-renta-fija-dolares/\">fondos de renta fija en dólares</a>, que suelen ser sensibles a las tasas internacionales. La decisión es de cada persona según su perfil y sus plazos.</p>",
-      "datos_clave": [
-        [
-          "Inflación EE.UU. octubre",
-          "0,4%",
-          "Esperado: 0,3%. Subyacente: 0,3%"
-        ],
-        [
-          "Tasa de la Fed",
-          "3,75%-4%",
-          "Próxima decisión: 9 de diciembre"
-        ],
-        [
-          "Riesgo país (10/11)",
-          "853 pb",
-          "-2,29% en la rueda, según Infobae"
-        ]
-      ],
-      "grafico": {
-        "titulo": "Inflación mensual de Estados Unidos",
-        "descripcion": "Variación mensual del índice de precios al consumidor (IPC), según Infobae.",
-        "sufijo": "%",
-        "items": [
-          [
-            "Agosto",
-            0.4
-          ],
-          [
-            "Septiembre",
-            0.6
-          ],
-          [
-            "Octubre",
-            0.4
-          ]
-        ]
-      },
-      "faqs": [
-        [
-          "¿Cuándo decide la Fed su próxima tasa?",
-          "En la reunión del 8 y 9 de diciembre de 2026; la decisión se conoce el 9."
-        ],
-        [
-          "¿Por qué una suba de tasas en EE.UU. afecta a Argentina?",
-          "Porque encarece el financiamiento para países emergentes y suele presionar sobre bonos, riesgo país y tipo de cambio."
-        ],
-        [
-          "¿Cómo quedó el riesgo país?",
-          "Bajó a 853 puntos el martes 10 de noviembre, con el mercado local cerrado por feriado."
-        ]
-      ],
-      "fuentes": [
-        {
-          "nombre": "Infobae: qué gastos aumentaron más en octubre",
-          "url": "https://www.infobae.com/estados-unidos/2026/11/10/inflacion-en-estados-unidos-que-gastos-aumentaron-mas-en-octubre-y-que-puede-pasar-con-las-tasas/"
-        },
-        {
-          "nombre": "Infobae: Wall Street cerró en rojo tras el dato de inflación",
-          "url": "https://www.infobae.com/estados-unidos/2026/11/10/wall-street-cerro-en-rojo-tras-el-dato-de-inflacion-en-estados-unidos-que-reforzo-las-expectativas-de-una-suba-de-tasas/"
-        },
-        {
-          "nombre": "Perfil: la inflación en EE.UU. se acelera",
-          "url": "https://www.perfil.com/economia/la-inflacion-en-estados-unidos-se-acelera-y-presiona-a-la-fed-para-subir-las-tasas-a40-aMCAx6z7Ql3g"
-        },
-        {
-          "nombre": "Infobae: tras dos feriados, el mercado argentino se pone al día",
-          "url": "https://www.infobae.com/economia/2026/11/11/tras-dos-feriados-el-mercado-argentino-tendra-que-ponerse-al-dia-con-limitaciones-por-el-dia-festivo-en-eeuu/"
-        },
-        {
-          "nombre": "El Despertador, 11 de noviembre de 2026",
-          "url": "https://eldespertador.substack.com/p/el-despertador-11-de-noviembre-2026"
-        }
-      ],
-      "relacionados": [
-        [
-          "/riesgo-pais/historico/",
-          "Riesgo país histórico"
-        ],
-        [
-          "/dolar/mep/",
-          "Dólar MEP hoy"
-        ]
-      ]
-    },
-    {
-      "slug": "riesgo-pais-baja-debajo-900-puntos-feriado-9-noviembre-2026",
-      "categoria": "mercado-argentino",
-      "titulo": "Riesgo país bajó de 900 puntos con rebote en Wall Street",
-      "h1": "El riesgo país cayó por debajo de los 900 puntos el 9 de noviembre, con bonos y ADRs en alza en Nueva York durante el feriado local",
-      "descripcion": "El riesgo país cayó a 873 puntos el 9 de noviembre con el mercado local cerrado. Qué pasó con bonos, ADRs y dólar, y qué mirar desde el miércoles 11.",
-      "resumen": "Con la Bolsa porteña cerrada por el feriado, el riesgo país bajó hasta la zona de 873-880 puntos el lunes 9, impulsado por bonos y ADRs en Nueva York y la caída del petróleo.",
-      "publicado": "2026-11-10T08:42:23-03:00",
-      "modificado": "2026-11-10T08:42:23-03:00",
-      "cuerpo": "<p>El <strong>riesgo país bajó el lunes 9 de noviembre de 2026</strong> y volvió por debajo de los 900 puntos básicos, aunque en Buenos Aires no hubo operaciones por el feriado nacional decretado por la visita del papa León XIV. Según los paneles de Rava Bursátil citados por Diario Río Negro, el indicador de JP Morgan <strong>cayó 7% y cerró en 873 puntos</strong>; Rosario Finanzas informó un cierre de 880 puntos, con una baja de 59 unidades. Durante la tarde, Infobae lo ubicaba en 911 puntos, 28 menos que la rueda anterior.</p>\n<h2>Qué pasó en Wall Street con los activos argentinos</h2>\n<p>Con la Bolsa porteña cerrada, la referencia fueron los <strong>bonos y ADRs que cotizan en Nueva York</strong>. Según Río Negro, entre los bonos subieron el GD46 (+1,5%), el AL29 (+0,2%) y el GD30 (+0,1%), mientras que el AE38 cayó 1,6% y el AL30 0,3%. En acciones, se destacaron IRSA (+4,1%), Ternium (+3,9%), Banco Supervielle (+3,6%) y Grupo Galicia (+3,3%). YPF fue la excepción, con una baja de 1,6%, en un día en que el petróleo cayó con fuerza.</p>\n<p>El rebote llega después de una semana muy negativa: según Ámbito, el viernes 6 el MSCI Merval perdió 0,6% y acumuló una caída semanal de 8,7%, con el riesgo país en la zona de 940 puntos. Podés ver la evolución completa en el <a href=\"/riesgo-pais/historico/\">riesgo país histórico</a> y el valor del día en la página de <a href=\"/riesgo-pais/\">riesgo país hoy</a>.</p>\n<h2>Por qué mejoró el clima: el contexto externo</h2>\n<p>El alivio vino de afuera. Según Infobae, a media jornada el S&amp;P 500 subía 2%, el Nasdaq 2,3% y el Dow Jones 1,8%, tras una semana previa de caídas. El petróleo Brent bajó cerca de 5% (Infobae y Diario Huarpe) o más de 6% según Río Negro, que lo ubicó en torno a 92 dólares por barril, luego de que Donald Trump —tras perder las elecciones de medio término— dijera que nuevos ataques a Irán son \"muy improbables\". Un petróleo más barato reduce presiones inflacionarias a nivel global, algo que suele favorecer a los activos de países emergentes.</p>\n<h2>Cómo quedó el dólar</h2>\n<p>Sin mercado local, las cotizaciones de referencia son las del viernes: <strong>oficial a $1.570</strong> y mayorista a $1.545,50. Según Río Negro, el <a href=\"/dolar/mep/\">dólar MEP</a> quedó en $1.583,82 y el contado con liquidación cayó 2,2%, a $1.637,43, con una brecha de apenas 0,9% entre oficial y MEP. Si querés ver qué esperan los analistas para los próximos meses, revisá la <a href=\"/dolar/proyeccion/\">proyección del dólar</a> y las <a href=\"/expectativas-de-mercado/\">expectativas de mercado del REM</a>.</p>\n<h2>Qué mirar desde el miércoles 11</h2>\n<p>El mercado local vuelve a operar el miércoles 11 de noviembre, ya que el martes 10 también es día inhábil. Ese día, según Río Negro, el Ministerio de Economía hará una <strong>licitación de bonos en pesos para renovar $10,5 billones</strong>. El resultado va a mostrar si la mejora del lunes en Nueva York se sostiene cuando operen los bonos en la plaza local.</p>\n<p>Para el ahorrista común, un riesgo país más bajo no cambia de inmediato la tasa de su plazo fijo, pero sí influye en el costo de financiamiento del Estado y de las empresas y en el humor del mercado. Si tenés pesos colocados, podés comparar en el <a href=\"/plazo-fijo/\">ranking de plazo fijo</a> y en el de <a href=\"/billeteras/\">billeteras virtuales</a>; si ahorrás en dólares, existen alternativas como los <a href=\"/fondos-renta-fija-dolares/\">fondos de renta fija en dólares</a>. La decisión es de cada persona según su perfil y sus plazos.</p>",
-      "datos_clave": [
-        [
-          "Riesgo país (9/11)",
-          "873 pb",
-          "-7% según Rava; otras fuentes: 880"
-        ],
-        [
-          "Dólar oficial BNA",
-          "$1.570",
-          "cierre del viernes 6/11"
-        ],
-        [
-          "Licitación del Tesoro (11/11)",
-          "$10,5 billones",
-          "vencimientos en pesos a renovar"
-        ]
-      ],
-      "grafico": {
-        "titulo": "Riesgo país: cierres recientes",
-        "descripcion": "Puntos básicos (EMBI de JP Morgan), cierres seleccionados",
-        "sufijo": " pb",
-        "items": [
-          [
-            "30/10",
-            787
-          ],
-          [
-            "4/11",
-            852
-          ],
-          [
-            "5/11",
-            925
-          ],
-          [
-            "9/11",
-            873
-          ]
-        ]
-      },
-      "faqs": [
-        [
-          "¿Cuánto cerró el riesgo país el 9 de noviembre de 2026?",
-          "En 873 puntos según Rava Bursátil (citado por Río Negro) y en 880 según Rosario Finanzas. Venía de la zona de 940 puntos."
-        ],
-        [
-          "¿Por qué bajó si el mercado argentino estaba cerrado?",
-          "El indicador se calcula con los bonos argentinos que cotizan en el exterior, que subieron en Nueva York en un día positivo para los mercados globales."
-        ],
-        [
-          "¿Cuándo vuelve a operar el mercado local?",
-          "El miércoles 11 de noviembre, después de los días inhábiles del lunes 9 y el martes 10."
-        ]
-      ],
-      "fuentes": [
-        {
-          "nombre": "Diario Río Negro",
-          "url": "https://www.rionegro.com.ar/economia/el-riesgo-pais-perforo-los-870-puntos-en-pleno-feriado-por-el-papa-el-impacto-del-alivio-externo-este-lunes-9-4791566/"
-        },
-        {
-          "nombre": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/09/cae-el-riesgo-pais-argentino-en-una-sesion-positiva-para-los-mercados-internacionales/"
-        },
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/los-adrs-rebotan-wall-street-mientras-no-hay-operatoria-local-el-feriado-n6343184"
-        },
-        {
-          "nombre": "Rosario Finanzas",
-          "url": "https://rosariofinanzas.ar/noticias/riesgo-pais-baja-de-900-puntos-y-acciones-argentinas-rebotan-3-en-wall-street"
-        },
-        {
-          "nombre": "Diario Huarpe",
-          "url": "https://www.diariohuarpe.com/nota/acciones-argentinas-subieron-en-wall-street-mientras-bajo-el-riesgo-pais-202611916110"
-        }
-      ],
-      "relacionados": [
-        [
-          "/riesgo-pais/historico/",
-          "Riesgo país histórico"
-        ],
-        [
-          "/dolar/mep/",
-          "Dólar MEP hoy"
         ]
       ]
     }
